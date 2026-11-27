@@ -1,4 +1,4 @@
-# Bolacha
+# Bolacha Studio
 
 *Desenvolvido com a colaboração do Claude (Anthropic) · Developed in collaboration with Claude (Anthropic)*
 
@@ -6,20 +6,20 @@
 
 *DVD and Blu-ray authoring on the Mac: menus, timelines, chapters, subtitles and multiple sound tracks, built as a folder, an image or a burned disc.*
 
-- **Baixar / Download:** [última versão / latest release](https://github.com/guidelamuta/bolacha-releases/releases/latest)
+- **Baixar / Download:** [última versão / latest release](https://github.com/guidelamuta/bolacha-studio-releases/releases/latest)
 - **Requisitos / Requirements:** Mac com chip Apple · macOS 14 (Sonoma) ou mais novo / Apple silicon Mac · macOS 14 (Sonoma) or later
 - **Atualizações / Updates:** automáticas, pelo menu Help → *Check for Updates…* / automatic, from the Help menu → *Check for Updates…*
 
-(Chamava-se Discwright até a versão 1.1. / *Called Discwright up to version 1.1.*)
+(Chamava-se Discwright até a 1.1 e Bolacha na 1.2. / *Called Discwright up to 1.1 and Bolacha in 1.2.*)
 
 ## Instalar / Install
 
-Baixe o `.dmg` em [Releases](https://github.com/guidelamuta/bolacha-releases/releases/latest), abra e arraste o
+Baixe o `.dmg` em [Releases](https://github.com/guidelamuta/bolacha-studio-releases/releases/latest), abra e arraste o
 app para **Applications**. O `.dmg` traz o app, o atalho para Applications, o guia em português
 (`LEIA-ME.md`) e o guia em inglês (`README-EN.md`). Na primeira abertura, o app baixa as
 ferramentas livres de disco que usa (cerca de 24 MB, uma vez só).
 
-*Download the `.dmg` from [Releases](https://github.com/guidelamuta/bolacha-releases/releases/latest), open it and
+*Download the `.dmg` from [Releases](https://github.com/guidelamuta/bolacha-studio-releases/releases/latest), open it and
 drag the app into **Applications**. The `.dmg` contains the app, the Applications shortcut, the
 Portuguese guide (`LEIA-ME.md`) and the English guide (`README-EN.md`). On first launch the app
 downloads the free disc tools it uses (about 24 MB, only once).*
@@ -36,15 +36,15 @@ matching signature. `appcast.xml` in this folder is the feed it checks.*
 
 ## Ferramentas de disco e código-fonte / Disc tools and source code
 
-O Bolacha usa programas livres para codificar o vídeo e escrever os discos: ffmpeg/ffprobe (com
+O Bolacha Studio usa programas livres para codificar o vídeo e escrever os discos: ffmpeg/ffprobe (com
 x264), dvdauthor/spumux e tsMuxeR, todos compilados a partir do código-fonte oficial. O app baixa
-todos da Release [`tools`](https://github.com/guidelamuta/bolacha-releases/releases/tag/tools),
+todos da Release [`tools`](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/tools),
 que também traz o `disc-tools-2-sources.zip`: o código-fonte completo, a alteração no tsMuxeR e os
 scripts de compilação. Cada programa mantém a sua licença (GPL 2.0 ou mais nova, Apache 2.0).
 
-*Bolacha runs free programs to encode video and write discs: ffmpeg/ffprobe (with x264),
+*Bolacha Studio runs free programs to encode video and write discs: ffmpeg/ffprobe (with x264),
 dvdauthor/spumux and tsMuxeR, all built from their official source. The app downloads them from
-the [`tools`](https://github.com/guidelamuta/bolacha-releases/releases/tag/tools) release, which
+the [`tools`](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/tools) release, which
 also holds `disc-tools-2-sources.zip`: the complete source, the tsMuxeR change and the build
 scripts. Each program keeps its own licence (GPL 2.0 or later, Apache 2.0).*
 
