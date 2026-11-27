@@ -1,13 +1,13 @@
 [
   {
     "name": "Bolacha Studio",
-    "version": "1.4",
-    "short": "1.4",
+    "version": "1.5",
+    "short": "1.5",
     "minos": "14.0",
-    "url": "https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v1.4/BolachaStudio-1.4.dmg",
-    "length": 6728624,
-    "signature": "ZXpHy8iBz2Ar+RPEzTFjB2Do3DqUdEQrgzLeP/WOLtqcSPHxy34OGQ3i7KTxqyZiUloZhIj+DGB13BrBNzs3Bw==",
-    "notes": "<p>Bolacha Studio 1.4</p>\n<ul>\n<li>If the app is still called Discwright or Bolacha in your Applications folder, it renames itself to Bolacha Studio the first time it opens.</li>\n</ul>\n<p>Bolacha Studio 1.4</p>\n<ul>\n<li>Se o app ainda se chama Discwright ou Bolacha na sua pasta Applications, ele passa a se chamar Bolacha Studio na primeira vez que abrir.</li>\n</ul>",
-    "date": "Fri, 27 Nov 2026 15:55:36 +0000"
+    "url": "https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v1.5/BolachaStudio-1.5.dmg",
+    "length": 6737617,
+    "signature": "PsdEpWTbWPOuWs0P2eDI+flqGj4/k3blfBVbGebKhKdq7kNtiQdlqvtDOu6NhWG4OAzz8UtghLVXNwAAft+yCQ==",
+    "notes": "<p>Bolacha Studio 1.5</p>\n<ul>\n<li>A second way to burn: &quot;Burn with: macOS / cdrecord&quot;. cdrecord talks to the drive directly, so it burns with drives macOS can&#x27;t use, such as some in old USB enclosures. The app spots those drives and picks cdrecord by itself.</li>\n<li>With more than one burner plugged in, choose which one under &quot;Burner&quot;.</li>\n<li>The disc tools are updated once (about 24 MB) to add cdrecord.</li>\n</ul>\n<p>Bolacha Studio 1.5</p>\n<ul>\n<li>Uma segunda forma de gravar: &quot;Burn with: macOS / cdrecord&quot;. O cdrecord conversa direto com o gravador, então grava com gravadores que o macOS não consegue usar, como alguns em caixas USB antigas. O app percebe esses gravadores e escolhe o cdrecord sozinho.</li>\n<li>Com mais de um gravador ligado, escolha qual usar em &quot;Burner&quot;.</li>\n<li>As ferramentas de disco são atualizadas uma vez (cerca de 24 MB) para incluir o cdrecord.</li>\n</ul>",
+    "date": "Fri, 27 Nov 2026 18:06:13 +0000"
   }
 ]

@@ -4,21 +4,25 @@
     <title>Bolacha Studio</title>
     <language>en</language>
     <item>
-      <title>Bolacha Studio 1.4</title>
-      <pubDate>Fri, 27 Nov 2026 15:55:36 +0000</pubDate>
-      <sparkle:version>1.4</sparkle:version>
-      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+      <title>Bolacha Studio 1.5</title>
+      <pubDate>Fri, 27 Nov 2026 18:06:13 +0000</pubDate>
+      <sparkle:version>1.5</sparkle:version>
+      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Bolacha Studio 1.4</p>
+      <description><![CDATA[<p>Bolacha Studio 1.5</p>
 <ul>
-<li>If the app is still called Discwright or Bolacha in your Applications folder, it renames itself to Bolacha Studio the first time it opens.</li>
+<li>A second way to burn: &quot;Burn with: macOS / cdrecord&quot;. cdrecord talks to the drive directly, so it burns with drives macOS can&#x27;t use, such as some in old USB enclosures. The app spots those drives and picks cdrecord by itself.</li>
+<li>With more than one burner plugged in, choose which one under &quot;Burner&quot;.</li>
+<li>The disc tools are updated once (about 24 MB) to add cdrecord.</li>
 </ul>
-<p>Bolacha Studio 1.4</p>
+<p>Bolacha Studio 1.5</p>
 <ul>
-<li>Se o app ainda se chama Discwright ou Bolacha na sua pasta Applications, ele passa a se chamar Bolacha Studio na primeira vez que abrir.</li>
+<li>Uma segunda forma de gravar: &quot;Burn with: macOS / cdrecord&quot;. O cdrecord conversa direto com o gravador, então grava com gravadores que o macOS não consegue usar, como alguns em caixas USB antigas. O app percebe esses gravadores e escolhe o cdrecord sozinho.</li>
+<li>Com mais de um gravador ligado, escolha qual usar em &quot;Burner&quot;.</li>
+<li>As ferramentas de disco são atualizadas uma vez (cerca de 24 MB) para incluir o cdrecord.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v1.4/BolachaStudio-1.4.dmg" length="6728624" type="application/octet-stream"
-                 sparkle:edSignature="ZXpHy8iBz2Ar+RPEzTFjB2Do3DqUdEQrgzLeP/WOLtqcSPHxy34OGQ3i7KTxqyZiUloZhIj+DGB13BrBNzs3Bw=="/>
+      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v1.5/BolachaStudio-1.5.dmg" length="6737617" type="application/octet-stream"
+                 sparkle:edSignature="PsdEpWTbWPOuWs0P2eDI+flqGj4/k3blfBVbGebKhKdq7kNtiQdlqvtDOu6NhWG4OAzz8UtghLVXNwAAft+yCQ=="/>
     </item>
   </channel>
 </rss>
