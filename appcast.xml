@@ -1,28 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
-    <title>Bolacha</title>
+    <title>Bolacha Studio</title>
     <language>en</language>
     <item>
-      <title>Bolacha 1.2</title>
-      <pubDate>Fri, 27 Nov 2026 15:22:02 +0000</pubDate>
-      <sparkle:version>1.2</sparkle:version>
-      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <title>Bolacha Studio 1.3</title>
+      <pubDate>Fri, 27 Nov 2026 15:43:58 +0000</pubDate>
+      <sparkle:version>1.3</sparkle:version>
+      <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Bolacha 1.2 (formerly Discwright)</p>
+      <description><![CDATA[<p>Bolacha Studio 1.3</p>
 <ul>
-<li>New name and a new icon: a biscuit that is also a disc.</li>
-<li>The disc tools now run on macOS 14 and later (before, DVD menus and Blu-ray needed the newest macOS); they download once more on first launch.</li>
-<li>If macOS quits the app (for example to install an update), unsaved changes are kept in the Auto-Save folder.</li>
+<li>New name: Bolacha Studio.</li>
+<li>The icon&#x27;s biscuit now has a smooth, round edge.</li>
 </ul>
-<p>Bolacha 1.2 (antes Discwright)</p>
+<p>Bolacha Studio 1.3</p>
 <ul>
-<li>Nome novo e ícone novo: uma bolacha que também é um disco.</li>
-<li>As ferramentas de disco agora rodam do macOS 14 em diante (antes, menus de DVD e Blu-ray exigiam o macOS mais novo); elas são baixadas mais uma vez na primeira abertura.</li>
-<li>Se o macOS fechar o app (por exemplo, para instalar uma atualização), as mudanças não salvas ficam na pasta Auto-Save.</li>
+<li>Nome novo: Bolacha Studio.</li>
+<li>A bolacha do ícone agora tem a borda lisa e arredondada.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/bolacha-releases/releases/download/v1.2/Bolacha-1.2.dmg" length="6741746" type="application/octet-stream"
-                 sparkle:edSignature="4N9nBdSWSy4SuNR9ZJOqFRWVP8wIC2kBDVNUM3kepBDc4sJmlag0ZG+IFb17UyA8N3t3aZ7jMNS6Qy0tN84FDA=="/>
+      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v1.3/BolachaStudio-1.3.dmg" length="6711634" type="application/octet-stream"
+                 sparkle:edSignature="MuKMw26T9X9u0BTc7gDD7KaYEAG+qvpV4RbSuXDnIlAeG4cUEg9GeWFPhlAFzF2NCpipY5EjsBVarEeO5Aj7AA=="/>
     </item>
   </channel>
 </rss>
