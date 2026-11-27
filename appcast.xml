@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
-    <title>Discwright</title>
+    <title>Bolacha</title>
     <language>en</language>
     <item>
-      <title>Discwright 1.1</title>
-      <pubDate>Fri, 27 Nov 2026 13:19:54 +0000</pubDate>
-      <sparkle:version>1.1</sparkle:version>
-      <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Discwright 1.1</p>
+      <title>Bolacha 1.2</title>
+      <pubDate>Fri, 27 Nov 2026 15:22:02 +0000</pubDate>
+      <sparkle:version>1.2</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Bolacha 1.2 (formerly Discwright)</p>
 <ul>
-<li>Guides in Portuguese and English, in the .dmg and in the Help menu.</li>
-<li>Clearer wording in a few commands and in Check Project.</li>
-<li>Complete licence notices for every library built into the app.</li>
+<li>New name and a new icon: a biscuit that is also a disc.</li>
+<li>The disc tools now run on macOS 14 and later (before, DVD menus and Blu-ray needed the newest macOS); they download once more on first launch.</li>
+<li>If macOS quits the app (for example to install an update), unsaved changes are kept in the Auto-Save folder.</li>
 </ul>
-<p>Discwright 1.1</p>
+<p>Bolacha 1.2 (antes Discwright)</p>
 <ul>
-<li>Guias em português e inglês, no .dmg e no menu Help.</li>
-<li>Textos mais claros em alguns comandos e no Check Project.</li>
-<li>Avisos de licença completos de todas as bibliotecas do app.</li>
+<li>Nome novo e ícone novo: uma bolacha que também é um disco.</li>
+<li>As ferramentas de disco agora rodam do macOS 14 em diante (antes, menus de DVD e Blu-ray exigiam o macOS mais novo); elas são baixadas mais uma vez na primeira abertura.</li>
+<li>Se o macOS fechar o app (por exemplo, para instalar uma atualização), as mudanças não salvas ficam na pasta Auto-Save.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/discwright-releases/releases/download/v1.1/Discwright-1.1.dmg" length="6187605" type="application/octet-stream"
-                 sparkle:edSignature="M3lDvoGRwR7DbIq2DI+5vHDru74FuSR2XJmWkzmwjeycHPF65jYWUWaoTM2Kn0Jr9vINwMaNEAbpCfN+XkWLDw=="/>
+      <enclosure url="https://github.com/guidelamuta/bolacha-releases/releases/download/v1.2/Bolacha-1.2.dmg" length="6741746" type="application/octet-stream"
+                 sparkle:edSignature="4N9nBdSWSy4SuNR9ZJOqFRWVP8wIC2kBDVNUM3kepBDc4sJmlag0ZG+IFb17UyA8N3t3aZ7jMNS6Qy0tN84FDA=="/>
     </item>
   </channel>
 </rss>

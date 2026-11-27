@@ -1,13 +1,13 @@
 [
   {
-    "name": "Discwright",
-    "version": "1.1",
-    "short": "1.1",
-    "minos": "11.0",
-    "url": "https://github.com/guidelamuta/discwright-releases/releases/download/v1.1/Discwright-1.1.dmg",
-    "length": 6187605,
-    "signature": "M3lDvoGRwR7DbIq2DI+5vHDru74FuSR2XJmWkzmwjeycHPF65jYWUWaoTM2Kn0Jr9vINwMaNEAbpCfN+XkWLDw==",
-    "notes": "<p>Discwright 1.1</p>\n<ul>\n<li>Guides in Portuguese and English, in the .dmg and in the Help menu.</li>\n<li>Clearer wording in a few commands and in Check Project.</li>\n<li>Complete licence notices for every library built into the app.</li>\n</ul>\n<p>Discwright 1.1</p>\n<ul>\n<li>Guias em português e inglês, no .dmg e no menu Help.</li>\n<li>Textos mais claros em alguns comandos e no Check Project.</li>\n<li>Avisos de licença completos de todas as bibliotecas do app.</li>\n</ul>",
-    "date": "Fri, 27 Nov 2026 13:19:54 +0000"
+    "name": "Bolacha",
+    "version": "1.2",
+    "short": "1.2",
+    "minos": "14.0",
+    "url": "https://github.com/guidelamuta/bolacha-releases/releases/download/v1.2/Bolacha-1.2.dmg",
+    "length": 6741746,
+    "signature": "4N9nBdSWSy4SuNR9ZJOqFRWVP8wIC2kBDVNUM3kepBDc4sJmlag0ZG+IFb17UyA8N3t3aZ7jMNS6Qy0tN84FDA==",
+    "notes": "<p>Bolacha 1.2 (formerly Discwright)</p>\n<ul>\n<li>New name and a new icon: a biscuit that is also a disc.</li>\n<li>The disc tools now run on macOS 14 and later (before, DVD menus and Blu-ray needed the newest macOS); they download once more on first launch.</li>\n<li>If macOS quits the app (for example to install an update), unsaved changes are kept in the Auto-Save folder.</li>\n</ul>\n<p>Bolacha 1.2 (antes Discwright)</p>\n<ul>\n<li>Nome novo e ícone novo: uma bolacha que também é um disco.</li>\n<li>As ferramentas de disco agora rodam do macOS 14 em diante (antes, menus de DVD e Blu-ray exigiam o macOS mais novo); elas são baixadas mais uma vez na primeira abertura.</li>\n<li>Se o macOS fechar o app (por exemplo, para instalar uma atualização), as mudanças não salvas ficam na pasta Auto-Save.</li>\n</ul>",
+    "date": "Fri, 27 Nov 2026 15:22:02 +0000"
   }
 ]
