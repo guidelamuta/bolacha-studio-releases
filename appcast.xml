@@ -4,23 +4,21 @@
     <title>Bolacha Studio</title>
     <language>en</language>
     <item>
-      <title>Bolacha Studio 1.3</title>
-      <pubDate>Fri, 27 Nov 2026 15:43:58 +0000</pubDate>
-      <sparkle:version>1.3</sparkle:version>
-      <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+      <title>Bolacha Studio 1.4</title>
+      <pubDate>Fri, 27 Nov 2026 15:55:36 +0000</pubDate>
+      <sparkle:version>1.4</sparkle:version>
+      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Bolacha Studio 1.3</p>
+      <description><![CDATA[<p>Bolacha Studio 1.4</p>
 <ul>
-<li>New name: Bolacha Studio.</li>
-<li>The icon&#x27;s biscuit now has a smooth, round edge.</li>
+<li>If the app is still called Discwright or Bolacha in your Applications folder, it renames itself to Bolacha Studio the first time it opens.</li>
 </ul>
-<p>Bolacha Studio 1.3</p>
+<p>Bolacha Studio 1.4</p>
 <ul>
-<li>Nome novo: Bolacha Studio.</li>
-<li>A bolacha do ícone agora tem a borda lisa e arredondada.</li>
+<li>Se o app ainda se chama Discwright ou Bolacha na sua pasta Applications, ele passa a se chamar Bolacha Studio na primeira vez que abrir.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v1.3/BolachaStudio-1.3.dmg" length="6711634" type="application/octet-stream"
-                 sparkle:edSignature="MuKMw26T9X9u0BTc7gDD7KaYEAG+qvpV4RbSuXDnIlAeG4cUEg9GeWFPhlAFzF2NCpipY5EjsBVarEeO5Aj7AA=="/>
+      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v1.4/BolachaStudio-1.4.dmg" length="6728624" type="application/octet-stream"
+                 sparkle:edSignature="ZXpHy8iBz2Ar+RPEzTFjB2Do3DqUdEQrgzLeP/WOLtqcSPHxy34OGQ3i7KTxqyZiUloZhIj+DGB13BrBNzs3Bw=="/>
     </item>
   </channel>
 </rss>
