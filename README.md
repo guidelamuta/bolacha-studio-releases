@@ -1,21 +1,47 @@
 # Discwright
 
-DVD and Blu-ray authoring for Apple Silicon Macs: menus, timelines, chapters, subtitles and sound
-tracks, built into a disc folder or image and burned to a disc.
+**Autoração de DVD e Blu-ray no Mac: menus, timelines, capítulos, legendas e várias trilhas de som, gravados em pasta, imagem ou disco.**
 
-- **Download:** the `.dmg` in [Releases](https://github.com/guidelamuta/discwright-releases/releases) — open it and drag Discwright into **Applications**.
-- **Requirements:** a Mac with Apple silicon, macOS 11 or later.
-- **First launch:** right-click Discwright → Open (it isn't from the App Store). It then downloads the free disc tools it uses (about 24 MB, once).
-- **Updates:** automatic, once a day, or Help → Check for Updates. Every update is signed (EdDSA) and the app only installs what carries the matching signature. `appcast.xml` here is the feed it checks.
+*DVD and Blu-ray authoring on the Mac: menus, timelines, chapters, subtitles and multiple sound tracks, built as a folder, an image or a burned disc.*
 
-## Disc tools and their source code
+- **Baixar / Download:** [última versão / latest release](https://github.com/guidelamuta/discwright-releases/releases/latest)
+- **Requisitos / Requirements:** Mac com chip Apple · macOS 11 ou mais novo / Apple silicon Mac · macOS 11 or later
+- **Atualizações / Updates:** automáticas, pelo menu Help → *Check for Updates…* / automatic, from the Help menu → *Check for Updates…*
 
-Discwright runs free programs to encode video and write discs: ffmpeg/ffprobe (with x264),
-dvdauthor/spumux and tsMuxeR. They are downloaded by the app from the
-[`tools` release](https://github.com/guidelamuta/discwright-releases/releases/tag/tools), which
-also holds `disc-tools-1-sources.zip`: the complete source of the GPL programs, the tsMuxeR
-change and the build scripts. Each program keeps its own licence (GPL 2.0 or later, Apache 2.0);
-the licence texts are in the tools package (`LICENSES/`) and the app's Help → Disc Tools →
-Licences and Sources.
+## Instalar / Install
 
-This repository has no source code of the app itself.
+Baixe o `.dmg` em [Releases](https://github.com/guidelamuta/discwright-releases/releases/latest), abra e arraste o
+app para **Applications**. O `.dmg` traz o app, o atalho para Applications, o guia em português
+(`LEIA-ME.md`) e o guia em inglês (`README-EN.md`). Na primeira abertura, o app baixa as
+ferramentas livres de disco que usa (cerca de 24 MB, uma vez só).
+
+*Download the `.dmg` from [Releases](https://github.com/guidelamuta/discwright-releases/releases/latest), open it and
+drag the app into **Applications**. The `.dmg` contains the app, the Applications shortcut, the
+Portuguese guide (`LEIA-ME.md`) and the English guide (`README-EN.md`). On first launch the app
+downloads the free disc tools it uses (about 24 MB, only once).*
+
+## Atualizações / Updates
+
+O app se atualiza sozinho: procura versão nova uma vez por dia (ou pelo menu Help →
+*Check for Updates…*). Cada atualização é assinada (EdDSA), e o app só instala o que tiver a
+assinatura certa. O `appcast.xml` desta pasta é o feed que ele consulta.
+
+*The app updates itself: it looks for a new version once a day (or from the Help menu →
+Check for Updates…). Every update is signed (EdDSA) and the app only installs what carries the
+matching signature. `appcast.xml` in this folder is the feed it checks.*
+
+## Ferramentas de disco e código-fonte / Disc tools and source code
+
+O Discwright usa programas livres para codificar o vídeo e escrever os discos: ffmpeg/ffprobe (com
+x264), dvdauthor/spumux e tsMuxeR. O app baixa todos da Release
+[`tools`](https://github.com/guidelamuta/discwright-releases/releases/tag/tools), que também traz o
+`disc-tools-1-sources.zip`: o código-fonte completo dos programas GPL, a alteração no tsMuxeR e os
+scripts de compilação. Cada programa mantém a sua licença (GPL 2.0 ou mais nova, Apache 2.0).
+
+*Discwright runs free programs to encode video and write discs: ffmpeg/ffprobe (with x264),
+dvdauthor/spumux and tsMuxeR. The app downloads them from the
+[`tools`](https://github.com/guidelamuta/discwright-releases/releases/tag/tools) release, which
+also holds `disc-tools-1-sources.zip`: the complete source of the GPL programs, the tsMuxeR change
+and the build scripts. Each program keeps its own licence (GPL 2.0 or later, Apache 2.0).*
+
+Este repositório não tem código-fonte do app. / *This repository has no source code of the app.*
