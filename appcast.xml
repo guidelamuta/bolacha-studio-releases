@@ -4,25 +4,25 @@
     <title>Bolacha Studio</title>
     <language>en</language>
     <item>
-      <title>Bolacha Studio 1.5</title>
-      <pubDate>Fri, 27 Nov 2026 18:06:13 +0000</pubDate>
-      <sparkle:version>1.5</sparkle:version>
-      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+      <title>Bolacha Studio 1.6</title>
+      <pubDate>Fri, 27 Nov 2026 18:54:05 +0000</pubDate>
+      <sparkle:version>1.6</sparkle:version>
+      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Bolacha Studio 1.5</p>
+      <description><![CDATA[<p>Bolacha Studio 1.6</p>
 <ul>
-<li>A second way to burn: &quot;Burn with: macOS / cdrecord&quot;. cdrecord talks to the drive directly, so it burns with drives macOS can&#x27;t use, such as some in old USB enclosures. The app spots those drives and picks cdrecord by itself.</li>
-<li>With more than one burner plugged in, choose which one under &quot;Burner&quot;.</li>
-<li>The disc tools are updated once (about 24 MB) to add cdrecord.</li>
+<li>Blu-ray: menu buttons now start the film as its own title, as on pressed discs. Some set-top players ignored the Menu and Title buttons now and then (more often after skipping chapters).</li>
+<li>Several copies: each further copy waits for a new blank disc, instead of taking the disc just burned straight back in.</li>
+<li>The Welcome window can be turned off (in the window or in Preferences) and has a close button.</li>
 </ul>
-<p>Bolacha Studio 1.5</p>
+<p>Bolacha Studio 1.6</p>
 <ul>
-<li>Uma segunda forma de gravar: &quot;Burn with: macOS / cdrecord&quot;. O cdrecord conversa direto com o gravador, então grava com gravadores que o macOS não consegue usar, como alguns em caixas USB antigas. O app percebe esses gravadores e escolhe o cdrecord sozinho.</li>
-<li>Com mais de um gravador ligado, escolha qual usar em &quot;Burner&quot;.</li>
-<li>As ferramentas de disco são atualizadas uma vez (cerca de 24 MB) para incluir o cdrecord.</li>
+<li>Blu-ray: os botões do menu agora iniciam o filme como um título próprio, como nos discos comerciais. Alguns aparelhos de mesa ignoravam os botões Menu e Title de vez em quando (mais depois de pular capítulos).</li>
+<li>Várias cópias: cada cópia seguinte espera um disco virgem novo, em vez de puxar de volta o disco que acabou de ser gravado.</li>
+<li>A janela Welcome pode ser desligada (na própria janela ou em Preferences) e ganhou um botão de fechar.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v1.5/BolachaStudio-1.5.dmg" length="6737617" type="application/octet-stream"
-                 sparkle:edSignature="PsdEpWTbWPOuWs0P2eDI+flqGj4/k3blfBVbGebKhKdq7kNtiQdlqvtDOu6NhWG4OAzz8UtghLVXNwAAft+yCQ=="/>
+      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v1.6/BolachaStudio-1.6.dmg" length="6734978" type="application/octet-stream"
+                 sparkle:edSignature="QSk+TCweCZtSGDIVFhmTwQxRZkzUp88nE2DAC9qnksMv8Py4EYOHrx/hwrR+ehlJUeRFGyMNkCIC7hO+DfJpDw=="/>
     </item>
   </channel>
 </rss>
