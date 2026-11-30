@@ -4,21 +4,23 @@
     <title>Bolacha Studio</title>
     <language>en</language>
     <item>
-      <title>Bolacha Studio 1.7</title>
-      <pubDate>Mon, 30 Nov 2026 19:17:52 +0000</pubDate>
-      <sparkle:version>1.7</sparkle:version>
-      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+      <title>Bolacha Studio 1.8</title>
+      <pubDate>Mon, 30 Nov 2026 19:51:05 +0000</pubDate>
+      <sparkle:version>1.8</sparkle:version>
+      <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Bolacha Studio 1.7</p>
+      <description><![CDATA[<p>Bolacha Studio 1.8</p>
 <ul>
-<li>Blu-ray subtitles: each line now gives the player time to prepare it before it is shown, and a line is no longer cleared a split second before the next one. Some set-top players could freeze (film still playing, no button answering) on discs with many subtitle lines. Build the disc again with 1.7 to get the fix.</li>
+<li>Building again encodes only what changed: a film or menu whose files and settings are the same as last time is used as it is, so a build after a small change takes minutes instead of hours. (The first build with 1.8 still encodes everything once. To encode everything from scratch, delete the disc&#x27;s folder in Movies/Bolacha Studio.)</li>
+<li>Blu-ray subtitles: a very short line right after another also gets the time the player needs.</li>
 </ul>
-<p>Bolacha Studio 1.7</p>
+<p>Bolacha Studio 1.8</p>
 <ul>
-<li>Legendas de Blu-ray: cada linha agora dá ao aparelho tempo de prepará-la antes de aparecer, e uma linha não é mais apagada uma fração de segundo antes da seguinte. Alguns aparelhos de mesa podiam travar (o filme seguia, nenhum botão respondia) em discos com muitas legendas. Gere o disco de novo na 1.7 para ter a correção.</li>
+<li>Ao gerar de novo, só é codificado o que mudou: um filme ou menu com os mesmos arquivos e ajustes da vez anterior é aproveitado como está, então gerar depois de uma mudança pequena leva minutos em vez de horas. (A primeira geração na 1.8 ainda codifica tudo uma vez. Para codificar tudo do zero, apague a pasta do disco em Movies/Bolacha Studio.)</li>
+<li>Legendas de Blu-ray: uma linha muito curta logo depois de outra também recebe o tempo que o aparelho precisa.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v1.7/BolachaStudio-1.7.dmg" length="6747842" type="application/octet-stream"
-                 sparkle:edSignature="xRtt6E/J96raEtUGVQ6im5PfuxRyU5WjW6F4G+vT3XYH67Uho3L24uu6tEkZzvROe4X1ViR5OgQjReEyyI1ACA=="/>
+      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v1.8/BolachaStudio-1.8.dmg" length="6757501" type="application/octet-stream"
+                 sparkle:edSignature="iznDPqLedBa1hCp1ROMCKExCPr6Tbd6kGxaBFvHz3mDKkFJNpM46w2yUWNTeRun7ImV2+Y5uvK2UHHhEF/9XAg=="/>
     </item>
   </channel>
 </rss>
