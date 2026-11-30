@@ -4,25 +4,21 @@
     <title>Bolacha Studio</title>
     <language>en</language>
     <item>
-      <title>Bolacha Studio 1.6</title>
-      <pubDate>Fri, 27 Nov 2026 18:54:05 +0000</pubDate>
-      <sparkle:version>1.6</sparkle:version>
-      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+      <title>Bolacha Studio 1.7</title>
+      <pubDate>Mon, 30 Nov 2026 19:17:52 +0000</pubDate>
+      <sparkle:version>1.7</sparkle:version>
+      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Bolacha Studio 1.6</p>
+      <description><![CDATA[<p>Bolacha Studio 1.7</p>
 <ul>
-<li>Blu-ray: menu buttons now start the film as its own title, as on pressed discs. Some set-top players ignored the Menu and Title buttons now and then (more often after skipping chapters).</li>
-<li>Several copies: each further copy waits for a new blank disc, instead of taking the disc just burned straight back in.</li>
-<li>The Welcome window can be turned off (in the window or in Preferences) and has a close button.</li>
+<li>Blu-ray subtitles: each line now gives the player time to prepare it before it is shown, and a line is no longer cleared a split second before the next one. Some set-top players could freeze (film still playing, no button answering) on discs with many subtitle lines. Build the disc again with 1.7 to get the fix.</li>
 </ul>
-<p>Bolacha Studio 1.6</p>
+<p>Bolacha Studio 1.7</p>
 <ul>
-<li>Blu-ray: os botões do menu agora iniciam o filme como um título próprio, como nos discos comerciais. Alguns aparelhos de mesa ignoravam os botões Menu e Title de vez em quando (mais depois de pular capítulos).</li>
-<li>Várias cópias: cada cópia seguinte espera um disco virgem novo, em vez de puxar de volta o disco que acabou de ser gravado.</li>
-<li>A janela Welcome pode ser desligada (na própria janela ou em Preferences) e ganhou um botão de fechar.</li>
+<li>Legendas de Blu-ray: cada linha agora dá ao aparelho tempo de prepará-la antes de aparecer, e uma linha não é mais apagada uma fração de segundo antes da seguinte. Alguns aparelhos de mesa podiam travar (o filme seguia, nenhum botão respondia) em discos com muitas legendas. Gere o disco de novo na 1.7 para ter a correção.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v1.6/BolachaStudio-1.6.dmg" length="6734978" type="application/octet-stream"
-                 sparkle:edSignature="QSk+TCweCZtSGDIVFhmTwQxRZkzUp88nE2DAC9qnksMv8Py4EYOHrx/hwrR+ehlJUeRFGyMNkCIC7hO+DfJpDw=="/>
+      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v1.7/BolachaStudio-1.7.dmg" length="6747842" type="application/octet-stream"
+                 sparkle:edSignature="xRtt6E/J96raEtUGVQ6im5PfuxRyU5WjW6F4G+vT3XYH67Uho3L24uu6tEkZzvROe4X1ViR5OgQjReEyyI1ACA=="/>
     </item>
   </channel>
 </rss>
