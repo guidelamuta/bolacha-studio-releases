@@ -1,13 +1,13 @@
 [
   {
     "name": "Bolacha Studio",
-    "version": "1.9",
-    "short": "1.9",
+    "version": "2.0",
+    "short": "2.0",
     "minos": "14.0",
-    "url": "https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v1.9/BolachaStudio-1.9.dmg",
-    "length": 6758456,
-    "signature": "5AL9xvf0VfZUBBrVqKbuUo2OSBUtvDXtToyDn2/yrCn8Hjws2mlR5gAjE3z+gBZYAxQ+NgIXXlLuci30f4LEAw==",
-    "notes": "<p>Bolacha Studio 1.9</p>\n<ul>\n<li>The guides now carry the terms of use (free, provided as is) and the trademark notice, and point to the current source package of the disc tools.</li>\n<li>No change to how discs are built or burned.</li>\n</ul>\n<p>Bolacha Studio 1.9</p>\n<ul>\n<li>Os guias agora trazem os termos de uso (gratuito, fornecido como está) e o aviso de marcas, e apontam para o pacote atual de código-fonte das ferramentas de disco.</li>\n<li>Nada muda na geração nem na gravação dos discos.</li>\n</ul>",
-    "date": "Wed, 02 Dec 2026 21:32:43 +0000"
+    "url": "https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2.0/BolachaStudio-2.0.dmg",
+    "length": 6773182,
+    "signature": "Y/ISD11GSJ0HECsYIbJsfFXukwvJInSEm/PqCZfXcrzpFAxaeRF0jLXNXtq8Xn+0yAKpfq82sgbneqlv/mf6DA==",
+    "notes": "<p>Bolacha Studio 2.0</p>\n<ul>\n<li>Help › About and Credits: everything the app is made with, whose it is and its licence, with the full notices one click away. The guides carry the same credits.</li>\n<li>Help › Support Bolacha Studio: a link for a voluntary donation. The app is free and stays free; a donation is a gift and buys no licence, feature or support.</li>\n</ul>\n<p>Bolacha Studio 2.0</p>\n<ul>\n<li>Help › About and Credits: tudo com que o app é feito, de quem é e a licença, com os avisos completos a um clique. Os guias trazem os mesmos créditos.</li>\n<li>Help › Support Bolacha Studio: um link para doação voluntária. O app é gratuito e continua gratuito; a doação é um presente e não compra licença, recurso nem suporte.</li>\n</ul>",
+    "date": "Wed, 02 Dec 2026 21:44:48 +0000"
   }
 ]
