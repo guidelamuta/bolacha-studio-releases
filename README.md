@@ -8,21 +8,46 @@
 
 - **Baixar / Download:** [última versão / latest release](https://github.com/guidelamuta/bolacha-studio-releases/releases/latest)
 - **Requisitos / Requirements:** Mac com chip Apple · macOS 14 (Sonoma) ou mais novo / Apple silicon Mac · macOS 14 (Sonoma) or later
+- **Primeira abertura / First launch:** o app não é verificado pela Apple; veja como liberar em [Instalar](#instalar--install) / the app isn't verified by Apple; see how to allow it under [Install](#instalar--install)
 - **Atualizações / Updates:** automáticas, pelo menu Help → *Check for Updates…* / automatic, from the Help menu → *Check for Updates…*
 
 (Chamava-se Discwright até a 1.1 e Bolacha na 1.2. / *Called Discwright up to 1.1 and Bolacha in 1.2.*)
 
 ## Instalar / Install
 
-Baixe o `.dmg` em [Releases](https://github.com/guidelamuta/bolacha-studio-releases/releases/latest), abra e arraste o
-app para **Applications**. O `.dmg` traz o app, o atalho para Applications, o guia em português
-(`LEIA-ME.md`) e o guia em inglês (`README-EN.md`). Na primeira abertura, o app baixa as
-ferramentas livres de disco que usa (cerca de 24 MB, uma vez só).
+1. Baixe o `.dmg` em [Releases](https://github.com/guidelamuta/bolacha-studio-releases/releases/latest), abra e arraste o
+   **Bolacha Studio** para **Applications**. O `.dmg` traz o app, o atalho para Applications, o guia em português
+   (`LEIA-ME.md`) e o guia em inglês (`README-EN.md`).
+2. **Primeira abertura (app não verificado pela Apple).** O app não tem a assinatura paga da Apple, então na
+   primeira vez o macOS bloqueia com um aviso de que não pode verificar o desenvolvedor. Para liberar:
+   - **macOS 15 (Sequoia) ou mais novo:** tente abrir o app uma vez e feche o aviso. Vá em
+     **Ajustes do Sistema → Privacidade e Segurança**, role até o fim e clique em **Abrir Mesmo Assim** ao lado
+     do nome do app. Confirme com **Abrir** (e a senha do Mac, se pedir).
+   - **macOS 14 (Sonoma):** clique com o **botão direito** no app em Applications → **Abrir** → **Abrir**.
+   - **Ou, de uma vez, pelo Terminal:**
+     ```
+     xattr -dr com.apple.quarantine "/Applications/Bolacha Studio.app"
+     ```
+   Isso só é preciso uma vez. Depois o app abre normal, e as atualizações chegam sem esse aviso. Cada
+   atualização é assinada e conferida pelo próprio app antes de instalar.
+3. Na primeira abertura, o app baixa as ferramentas livres de disco que usa (cerca de 24 MB, uma vez só).
 
-*Download the `.dmg` from [Releases](https://github.com/guidelamuta/bolacha-studio-releases/releases/latest), open it and
-drag the app into **Applications**. The `.dmg` contains the app, the Applications shortcut, the
-Portuguese guide (`LEIA-ME.md`) and the English guide (`README-EN.md`). On first launch the app
-downloads the free disc tools it uses (about 24 MB, only once).*
+*1. Download the `.dmg` from [Releases](https://github.com/guidelamuta/bolacha-studio-releases/releases/latest), open it
+and drag **Bolacha Studio** into **Applications**. The `.dmg` contains the app, the Applications shortcut, the
+Portuguese guide (`LEIA-ME.md`) and the English guide (`README-EN.md`).*
+
+*2. **First launch (app not verified by Apple).** The app has no paid Apple signature, so the first time macOS
+blocks it, saying it cannot verify the developer. To allow it:*
+- ***macOS 15 (Sequoia) or later:** try to open the app once and close the warning. Go to **System Settings →
+  Privacy & Security**, scroll to the bottom and click **Open Anyway** next to the app's name. Confirm with
+  **Open** (and your Mac password, if asked).*
+- ***macOS 14 (Sonoma):** right-click the app in Applications → **Open** → **Open**.*
+- ***Or, once and for all, in Terminal:*** `xattr -dr com.apple.quarantine "/Applications/Bolacha Studio.app"`
+
+*This is only needed once. After that the app opens normally and updates arrive without the warning; each update
+is signed and checked by the app before installing.*
+
+*3. On first launch the app downloads the free disc tools it uses (about 24 MB, only once).*
 
 ## Atualizações / Updates
 
