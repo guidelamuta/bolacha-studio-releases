@@ -49,6 +49,34 @@ the [`tools`](https://github.com/guidelamuta/bolacha-studio-releases/releases/ta
 also holds `disc-tools-3-sources.zip`: the complete source, the tsMuxeR change and the build
 scripts. Each program keeps its own licence (GPL 2.0 or later, Apache 2.0, CDDL 1.0).*
 
+## Créditos / Credits
+
+O Bolacha Studio é feito com programas e bibliotecas livres. / *Bolacha Studio is made with free
+programs and libraries.*
+
+- **ffmpeg, ffprobe** (FFmpeg developers) · **x264** (x264 project) — GPL 2.0+
+- **dvdauthor, spumux** (Scott Smith and contributors) — GPL 2.0+
+- **tsMuxeR** (its contributors) — Apache 2.0
+- **cdrecord / cdrtools** (Joerg Schilling) — CDDL 1.0
+- **libpng** — libpng licence · **FreeType** — FreeType licence (portions of this software are copyright © The FreeType Project, www.freetype.org)
+- **egui, eframe** (Emil Ernerfeldt and contributors) and about 150 other Rust libraries — MIT, Apache 2.0, Zlib, ISC, BSD
+- **Ubuntu Light** (Canonical, Ubuntu Font Licence) · **Hack** (MIT) · **Noto Emoji** (OFL) · **emoji-icon-font** (MIT)
+- **Sparkle** (Sparkle Project) — MIT
+
+Os avisos completos estão em **Help → About and Credits**, no `Licenses.txt` dentro do app e na
+pasta `LICENSES` das ferramentas. / *The full notices are in **Help → About and Credits**, in
+`Licenses.txt` inside the app and in the tools' `LICENSES` folder.*
+
+## Apoiar / Support
+
+O Bolacha Studio é gratuito e continua gratuito. Se ele ajuda no seu trabalho, você pode contribuir
+com uma doação de qualquer valor: <https://buymeacoffee.com/guidelamuta>. A doação é um presente:
+não compra licença, recurso nem suporte.
+
+*Bolacha Studio is free and stays free. If it helps your work, you can contribute a donation of any
+size: <https://buymeacoffee.com/guidelamuta>. A donation is a gift: it buys no licence, feature or
+support.*
+
 ## Termos de uso e marcas / Terms of use and trademarks
 
 O Bolacha Studio é gratuito e fornecido como está, sem garantia de nenhum tipo; o uso é por conta
