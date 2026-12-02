@@ -37,15 +37,28 @@ matching signature. `appcast.xml` in this folder is the feed it checks.*
 ## Ferramentas de disco e código-fonte / Disc tools and source code
 
 O Bolacha Studio usa programas livres para codificar o vídeo e escrever os discos: ffmpeg/ffprobe (com
-x264), dvdauthor/spumux e tsMuxeR, todos compilados a partir do código-fonte oficial. O app baixa
+x264), dvdauthor/spumux, tsMuxeR e cdrecord, todos compilados a partir do código-fonte oficial. O app baixa
 todos da Release [`tools`](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/tools),
-que também traz o `disc-tools-2-sources.zip`: o código-fonte completo, a alteração no tsMuxeR e os
-scripts de compilação. Cada programa mantém a sua licença (GPL 2.0 ou mais nova, Apache 2.0).
+que também traz o `disc-tools-3-sources.zip`: o código-fonte completo, a alteração no tsMuxeR e os
+scripts de compilação. Cada programa mantém a sua licença (GPL 2.0 ou mais nova, Apache 2.0,
+CDDL 1.0).
 
 *Bolacha Studio runs free programs to encode video and write discs: ffmpeg/ffprobe (with x264),
-dvdauthor/spumux and tsMuxeR, all built from their official source. The app downloads them from
+dvdauthor/spumux, tsMuxeR and cdrecord, all built from their official source. The app downloads them from
 the [`tools`](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/tools) release, which
-also holds `disc-tools-2-sources.zip`: the complete source, the tsMuxeR change and the build
-scripts. Each program keeps its own licence (GPL 2.0 or later, Apache 2.0).*
+also holds `disc-tools-3-sources.zip`: the complete source, the tsMuxeR change and the build
+scripts. Each program keeps its own licence (GPL 2.0 or later, Apache 2.0, CDDL 1.0).*
+
+## Termos de uso e marcas / Terms of use and trademarks
+
+O Bolacha Studio é gratuito e fornecido como está, sem garantia de nenhum tipo; o uso é por conta
+de quem usa. DVD e Blu-ray Disc são marcas dos seus respectivos donos, citadas só para dizer com
+quais formatos o app trabalha. O Bolacha Studio é um projeto independente: não é certificado,
+licenciado nem endossado pelos donos dessas marcas ou formatos. Mac e macOS são marcas da Apple Inc.
+
+*Bolacha Studio is free and provided as is, without warranty of any kind; you use it at your own
+risk. DVD and Blu-ray Disc are trademarks of their respective owners, named only to say which
+formats the app works with. Bolacha Studio is an independent project: it is not certified, licensed
+or endorsed by the owners of those trademarks or formats. Mac and macOS are trademarks of Apple Inc.*
 
 Este repositório não tem código-fonte do app. / *This repository has no source code of the app.*
