@@ -4,23 +4,23 @@
     <title>Bolacha Studio</title>
     <language>en</language>
     <item>
-      <title>Bolacha Studio 1.8</title>
-      <pubDate>Mon, 30 Nov 2026 19:51:05 +0000</pubDate>
-      <sparkle:version>1.8</sparkle:version>
-      <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
+      <title>Bolacha Studio 1.9</title>
+      <pubDate>Wed, 02 Dec 2026 21:32:43 +0000</pubDate>
+      <sparkle:version>1.9</sparkle:version>
+      <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Bolacha Studio 1.8</p>
+      <description><![CDATA[<p>Bolacha Studio 1.9</p>
 <ul>
-<li>Building again encodes only what changed: a film or menu whose files and settings are the same as last time is used as it is, so a build after a small change takes minutes instead of hours. (The first build with 1.8 still encodes everything once. To encode everything from scratch, delete the disc&#x27;s folder in Movies/Bolacha Studio.)</li>
-<li>Blu-ray subtitles: a very short line right after another also gets the time the player needs.</li>
+<li>The guides now carry the terms of use (free, provided as is) and the trademark notice, and point to the current source package of the disc tools.</li>
+<li>No change to how discs are built or burned.</li>
 </ul>
-<p>Bolacha Studio 1.8</p>
+<p>Bolacha Studio 1.9</p>
 <ul>
-<li>Ao gerar de novo, só é codificado o que mudou: um filme ou menu com os mesmos arquivos e ajustes da vez anterior é aproveitado como está, então gerar depois de uma mudança pequena leva minutos em vez de horas. (A primeira geração na 1.8 ainda codifica tudo uma vez. Para codificar tudo do zero, apague a pasta do disco em Movies/Bolacha Studio.)</li>
-<li>Legendas de Blu-ray: uma linha muito curta logo depois de outra também recebe o tempo que o aparelho precisa.</li>
+<li>Os guias agora trazem os termos de uso (gratuito, fornecido como está) e o aviso de marcas, e apontam para o pacote atual de código-fonte das ferramentas de disco.</li>
+<li>Nada muda na geração nem na gravação dos discos.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v1.8/BolachaStudio-1.8.dmg" length="6757501" type="application/octet-stream"
-                 sparkle:edSignature="iznDPqLedBa1hCp1ROMCKExCPr6Tbd6kGxaBFvHz3mDKkFJNpM46w2yUWNTeRun7ImV2+Y5uvK2UHHhEF/9XAg=="/>
+      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v1.9/BolachaStudio-1.9.dmg" length="6758456" type="application/octet-stream"
+                 sparkle:edSignature="5AL9xvf0VfZUBBrVqKbuUo2OSBUtvDXtToyDn2/yrCn8Hjws2mlR5gAjE3z+gBZYAxQ+NgIXXlLuci30f4LEAw=="/>
     </item>
   </channel>
 </rss>
