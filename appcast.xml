@@ -4,23 +4,23 @@
     <title>Bolacha Studio</title>
     <language>en</language>
     <item>
-      <title>Bolacha Studio 2.1</title>
-      <pubDate>Thu, 03 Dec 2026 00:16:51 +0000</pubDate>
-      <sparkle:version>2.1</sparkle:version>
-      <sparkle:shortVersionString>2.1</sparkle:shortVersionString>
+      <title>Bolacha Studio 2.2</title>
+      <pubDate>Thu, 03 Dec 2026 23:28:47 +0000</pubDate>
+      <sparkle:version>2.2</sparkle:version>
+      <sparkle:shortVersionString>2.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Bolacha Studio 2.1</p>
+      <description><![CDATA[<p>Bolacha Studio 2.2</p>
 <ul>
-<li>The guides and Help › About and Credits no longer carry the collaboration credit line.</li>
-<li>No change to how discs are built or burned.</li>
+<li>New icon: the biscuit-disc on a night-blue glass square, with a smoother centre ring.</li>
+<li>Licence and privacy audit reviewed; no change to how discs are built or burned.</li>
 </ul>
-<p>Bolacha Studio 2.1</p>
+<p>Bolacha Studio 2.2</p>
 <ul>
-<li>Os guias e o Help › About and Credits não trazem mais a linha de crédito de colaboração.</li>
-<li>Nada muda na geração nem na gravação dos discos.</li>
+<li>Ícone novo: a bolacha-disco num quadrado azul de vidro, com o anel do miolo mais liso.</li>
+<li>Auditoria de licenças e privacidade revisada; nada muda na geração nem na gravação dos discos.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2.1/BolachaStudio-2.1.dmg" length="6769384" type="application/octet-stream"
-                 sparkle:edSignature="/Qu5uWvWQ5UH+Gr4hBuQied9efv4GDY/p4DUaEcxYYiZZWuD4IptYhvLfrkUBROsGGZzC/8RmpgXwPPhjiyLAQ=="/>
+      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2.2/BolachaStudio-2.2.dmg" length="6835745" type="application/octet-stream"
+                 sparkle:edSignature="/j67SoogR7yaLl5w1eUs4WUUxu2B+LB6CPDD/UONlghDpo1gd3o3+UbMvU9YxKZrYswvzyMKg3kKlEbQ3A9fBg=="/>
     </item>
   </channel>
 </rss>

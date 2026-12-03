@@ -1,5 +1,12 @@
 # Bolacha Studio — histórico de versões / version history
 
+## 2.2 — 2026-12-03
+
+- Ícone novo: a bolacha-disco num quadrado azul de vidro, com o anel do miolo mais liso.
+- *New icon: the biscuit-disc on a night-blue glass square, with a smoother centre ring.*
+- Auditoria de licenças e privacidade revisada; nada muda na geração nem na gravação dos discos.
+- *Licence and privacy audit reviewed; no change to how discs are built or burned.*
+
 ## 2.1 — 2026-12-02
 
 - Os guias e o Help › About and Credits não trazem mais a linha de crédito de colaboração.

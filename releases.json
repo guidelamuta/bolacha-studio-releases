@@ -1,13 +1,13 @@
 [
   {
     "name": "Bolacha Studio",
-    "version": "2.1",
-    "short": "2.1",
+    "version": "2.2",
+    "short": "2.2",
     "minos": "14.0",
-    "url": "https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2.1/BolachaStudio-2.1.dmg",
-    "length": 6769384,
-    "signature": "/Qu5uWvWQ5UH+Gr4hBuQied9efv4GDY/p4DUaEcxYYiZZWuD4IptYhvLfrkUBROsGGZzC/8RmpgXwPPhjiyLAQ==",
-    "notes": "<p>Bolacha Studio 2.1</p>\n<ul>\n<li>The guides and Help › About and Credits no longer carry the collaboration credit line.</li>\n<li>No change to how discs are built or burned.</li>\n</ul>\n<p>Bolacha Studio 2.1</p>\n<ul>\n<li>Os guias e o Help › About and Credits não trazem mais a linha de crédito de colaboração.</li>\n<li>Nada muda na geração nem na gravação dos discos.</li>\n</ul>",
-    "date": "Thu, 03 Dec 2026 00:16:51 +0000"
+    "url": "https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2.2/BolachaStudio-2.2.dmg",
+    "length": 6835745,
+    "signature": "/j67SoogR7yaLl5w1eUs4WUUxu2B+LB6CPDD/UONlghDpo1gd3o3+UbMvU9YxKZrYswvzyMKg3kKlEbQ3A9fBg==",
+    "notes": "<p>Bolacha Studio 2.2</p>\n<ul>\n<li>New icon: the biscuit-disc on a night-blue glass square, with a smoother centre ring.</li>\n<li>Licence and privacy audit reviewed; no change to how discs are built or burned.</li>\n</ul>\n<p>Bolacha Studio 2.2</p>\n<ul>\n<li>Ícone novo: a bolacha-disco num quadrado azul de vidro, com o anel do miolo mais liso.</li>\n<li>Auditoria de licenças e privacidade revisada; nada muda na geração nem na gravação dos discos.</li>\n</ul>",
+    "date": "Thu, 03 Dec 2026 23:28:47 +0000"
   }
 ]
