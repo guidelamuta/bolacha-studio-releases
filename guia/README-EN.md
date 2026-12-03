@@ -1,7 +1,5 @@
 # Bolacha Studio
 
-*Developed in collaboration with Claude (Anthropic)*
-
 **DVD and Blu-ray authoring on the Mac: menus, timelines, chapters, subtitles and multiple sound tracks, built as a folder, an image or a burned disc.**
 
 For making real DVDs and Blu-ray discs, with menus that work on a living-room player. You import
@@ -129,7 +127,6 @@ list inside the app.
 - **egui and eframe**, by Emil Ernerfeldt and contributors, and about 150 other Rust libraries (MIT, Apache 2.0, Zlib, ISC, BSD): the interface and the rest of the app.
 - Interface fonts: **Ubuntu Light** (Canonical, Ubuntu Font Licence), **Hack** (MIT), **Noto Emoji** (OFL) and **emoji-icon-font** (MIT).
 - **Sparkle**, by the Sparkle Project (MIT): automatic updates.
-- Developed in collaboration with Claude (Anthropic).
 
 The full notices of each piece are in `Licenses.txt` inside the app and in the disc tools'
 `LICENSES` folder.

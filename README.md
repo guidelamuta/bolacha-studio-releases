@@ -6,8 +6,6 @@
 
 [English](README-EN.md) · [Guia completo](guia/LEIA-ME.md) · [Histórico de versões](CHANGELOG.md)
 
-*Desenvolvido com a colaboração do Claude (Anthropic)*
-
 ![Bolacha Studio](assets/bolacha-studio.png)
 
 ## Recursos

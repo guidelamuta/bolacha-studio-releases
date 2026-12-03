@@ -1,7 +1,5 @@
 # Bolacha Studio
 
-*Desenvolvido com a colaboração do Claude (Anthropic)*
-
 **Autoração de DVD e Blu-ray no Mac: menus, timelines, capítulos, legendas e várias trilhas de som, gravados em pasta, imagem ou disco.**
 
 Para montar DVDs e Blu-rays de verdade, com menus que funcionam no aparelho da sala. Você importa
@@ -131,7 +129,6 @@ lista dentro do app.
 - **egui e eframe**, de Emil Ernerfeldt e colaboradores, e cerca de 150 outras bibliotecas Rust (MIT, Apache 2.0, Zlib, ISC, BSD): a interface e o resto do app.
 - Fontes da interface: **Ubuntu Light** (Canonical, Ubuntu Font Licence), **Hack** (MIT), **Noto Emoji** (OFL) e **emoji-icon-font** (MIT).
 - **Sparkle**, do Sparkle Project (MIT): as atualizações automáticas.
-- Desenvolvido com a colaboração do Claude (Anthropic).
 
 Os avisos completos de cada peça estão no arquivo `Licenses.txt` dentro do app e na pasta `LICENSES`
 das ferramentas de disco.
