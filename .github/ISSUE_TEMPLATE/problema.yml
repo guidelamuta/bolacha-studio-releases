@@ -7,7 +7,7 @@ body:
     attributes:
       label: Versão do app / App version
       description: Help → About and Credits
-      placeholder: "2.0"
+      placeholder: "2.2"
     validations:
       required: true
   - type: input
@@ -34,7 +34,7 @@ body:
     attributes:
       label: Gravador ou aparelho (opcional) / Burner or player (optional)
       description: Se o problema é ao gravar ou ao tocar o disco / If the problem is when burning or playing the disc
-      placeholder: "Gravador USB / USB burner, LG BP250"
+      placeholder: "Gravador USB, aparelho de Blu-ray da sala / USB burner, living-room Blu-ray player"
   - type: textarea
     id: oque
     attributes:
