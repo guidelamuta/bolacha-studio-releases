@@ -1,5 +1,12 @@
 # Bolacha Studio — histórico de versões / version history
 
+## 2.1 — 2026-12-02
+
+- Os guias e o Help › About and Credits não trazem mais a linha de crédito de colaboração.
+- *The guides and Help › About and Credits no longer carry the collaboration credit line.*
+- Nada muda na geração nem na gravação dos discos.
+- *No change to how discs are built or burned.*
+
 ## 2.0 — 2026-12-02
 
 - Help › About and Credits: tudo com que o app é feito, de quem é e a licença, com os avisos completos a um clique. Os guias trazem os mesmos créditos.

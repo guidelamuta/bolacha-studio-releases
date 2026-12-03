@@ -18,7 +18,7 @@
 
 ## Baixar e instalar
 
-- **Baixar:** [versão 2.0 (.dmg)](https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2.0/BolachaStudio-2.0.dmg) · [página da versão](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2.0)
+- **Baixar:** [versão 2.1 (.dmg)](https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2.1/BolachaStudio-2.1.dmg) · [página da versão](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2.1)
 - **Requisitos:** Mac com chip Apple · macOS 14 (Sonoma) ou mais novo · gravador de DVD ou Blu-ray para gravar discos
 - **Primeira abertura:** o app não é verificado pela Apple: no macOS 15 ou mais novo, tente abrir e depois vá em *Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*; no macOS 14, botão direito → *Abrir*. Ou no Terminal: `xattr -dr com.apple.quarantine "/Applications/Bolacha Studio.app"`. [Passo a passo](#instalar)
 - **Atualizações:** automáticas, pelo menu Help → *Check for Updates…*
