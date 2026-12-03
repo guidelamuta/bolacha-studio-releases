@@ -1,0 +1,82 @@
+# Bolacha Studio — histórico de versões / version history
+
+## 2.0 — 2026-12-02
+
+- Help › About and Credits: tudo com que o app é feito, de quem é e a licença, com os avisos completos a um clique. Os guias trazem os mesmos créditos.
+- *Help › About and Credits: everything the app is made with, whose it is and its licence, with the full notices one click away. The guides carry the same credits.*
+- Help › Support Bolacha Studio: um link para doação voluntária. O app é gratuito e continua gratuito; a doação é um presente e não compra licença, recurso nem suporte.
+- *Help › Support Bolacha Studio: a link for a voluntary donation. The app is free and stays free; a donation is a gift and buys no licence, feature or support.*
+
+## 1.9 — 2026-12-02
+
+- Os guias agora trazem os termos de uso (gratuito, fornecido como está) e o aviso de marcas, e apontam para o pacote atual de código-fonte das ferramentas de disco.
+- *The guides now carry the terms of use (free, provided as is) and the trademark notice, and point to the current source package of the disc tools.*
+- Nada muda na geração nem na gravação dos discos.
+- *No change to how discs are built or burned.*
+
+## 1.8 — 2026-11-30
+
+- Ao gerar de novo, só é codificado o que mudou: um filme ou menu com os mesmos arquivos e ajustes da vez anterior é aproveitado como está, então gerar depois de uma mudança pequena leva minutos em vez de horas. (A primeira geração na 1.8 ainda codifica tudo uma vez. Para codificar tudo do zero, apague a pasta do disco em Movies/Bolacha Studio.)
+- *Building again encodes only what changed: a film or menu whose files and settings are the same as last time is used as it is, so a build after a small change takes minutes instead of hours. (The first build with 1.8 still encodes everything once. To encode everything from scratch, delete the disc's folder in Movies/Bolacha Studio.)*
+- Legendas de Blu-ray: uma linha muito curta logo depois de outra também recebe o tempo que o aparelho precisa.
+- *Blu-ray subtitles: a very short line right after another also gets the time the player needs.*
+
+## 1.7 — 2026-11-30
+
+- Legendas de Blu-ray: cada linha agora dá ao aparelho tempo de prepará-la antes de aparecer, e uma linha não é mais apagada uma fração de segundo antes da seguinte. Alguns aparelhos de mesa podiam travar (o filme seguia, nenhum botão respondia) em discos com muitas legendas. Gere o disco de novo na 1.7 para ter a correção.
+- *Blu-ray subtitles: each line now gives the player time to prepare it before it is shown, and a line is no longer cleared a split second before the next one. Some set-top players could freeze (film still playing, no button answering) on discs with many subtitle lines. Build the disc again with 1.7 to get the fix.*
+
+## 1.6 — 2026-11-27
+
+- Blu-ray: os botões do menu agora iniciam o filme como um título próprio, como nos discos comerciais. Alguns aparelhos de mesa ignoravam os botões Menu e Title de vez em quando (mais depois de pular capítulos).
+- *Blu-ray: menu buttons now start the film as its own title, as on pressed discs. Some set-top players ignored the Menu and Title buttons now and then (more often after skipping chapters).*
+- Várias cópias: cada cópia seguinte espera um disco virgem novo, em vez de puxar de volta o disco que acabou de ser gravado.
+- *Several copies: each further copy waits for a new blank disc, instead of taking the disc just burned straight back in.*
+- A janela Welcome pode ser desligada (na própria janela ou em Preferences) e ganhou um botão de fechar.
+- *The Welcome window can be turned off (in the window or in Preferences) and has a close button.*
+
+## 1.5 — 2026-11-27
+
+- Uma segunda forma de gravar: "Burn with: macOS / cdrecord". O cdrecord conversa direto com o gravador, então grava com gravadores que o macOS não consegue usar, como alguns em caixas USB antigas. O app percebe esses gravadores e escolhe o cdrecord sozinho.
+- *A second way to burn: "Burn with: macOS / cdrecord". cdrecord talks to the drive directly, so it burns with drives macOS can't use, such as some in old USB enclosures. The app spots those drives and picks cdrecord by itself.*
+- Com mais de um gravador ligado, escolha qual usar em "Burner".
+- *With more than one burner plugged in, choose which one under "Burner".*
+- As ferramentas de disco são atualizadas uma vez (cerca de 24 MB) para incluir o cdrecord.
+- *The disc tools are updated once (about 24 MB) to add cdrecord.*
+
+## 1.4 — 2026-11-27
+
+- Se o app ainda se chama Discwright ou Bolacha na sua pasta Applications, ele passa a se chamar Bolacha Studio na primeira vez que abrir.
+- *If the app is still called Discwright or Bolacha in your Applications folder, it renames itself to Bolacha Studio the first time it opens.*
+
+## 1.3 — 2026-11-27
+
+- Nome novo: Bolacha Studio.
+- *New name: Bolacha Studio.*
+- A bolacha do ícone agora tem a borda lisa e arredondada.
+- *The icon's biscuit now has a smooth, round edge.*
+
+## 1.2 — 2026-11-27
+
+- Nome novo e ícone novo: uma bolacha que também é um disco.
+- *New name and a new icon: a biscuit that is also a disc.*
+- As ferramentas de disco agora rodam do macOS 14 em diante (antes, menus de DVD e Blu-ray exigiam o macOS mais novo); elas são baixadas mais uma vez na primeira abertura.
+- *The disc tools now run on macOS 14 and later (before, DVD menus and Blu-ray needed the newest macOS); they download once more on first launch.*
+- Se o macOS fechar o app (por exemplo, para instalar uma atualização), as mudanças não salvas ficam na pasta Auto-Save.
+- *If macOS quits the app (for example to install an update), unsaved changes are kept in the Auto-Save folder.*
+
+## 1.1 — 2026-11-27
+
+- Guias em português e inglês, no .dmg e no menu Help.
+- *Guides in Portuguese and English, in the .dmg and in the Help menu.*
+- Textos mais claros em alguns comandos e no Check Project.
+- *Clearer wording in a few commands and in Check Project.*
+- Avisos de licença completos de todas as bibliotecas do app.
+- *Complete licence notices for every library built into the app.*
+
+## 1.0 — 2026-11-27
+
+- Primeira versão pública, com atualização automática (Help > Check for Updates).
+- *First public version, with automatic updates (Help > Check for Updates).*
+- Na primeira abertura, baixa as ferramentas livres de disco que usa (cerca de 24 MB, uma vez só).
+- *On first launch it downloads the free disc tools it uses (about 24 MB, once).*

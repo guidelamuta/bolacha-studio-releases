@@ -1,0 +1,50 @@
+name: Problema / Bug
+description: Algo não funcionou como esperado / Something didn't work as expected
+labels: ["problema"]
+body:
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do app / App version
+      description: Help → About and Credits
+      placeholder: "2.0"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS e Mac / macOS and Mac
+      description: Menu Apple → Sobre Este Mac / Apple menu → About This Mac
+      placeholder: "macOS 15.2, Apple M2"
+    validations:
+      required: true
+  - type: dropdown
+    id: disco
+    attributes:
+      label: Tipo de disco / Disc type
+      options:
+        - DVD (NTSC)
+        - DVD (PAL)
+        - Blu-ray
+        - Não se aplica / Not applicable
+    validations:
+      required: true
+  - type: input
+    id: aparelho
+    attributes:
+      label: Gravador ou aparelho (opcional) / Burner or player (optional)
+      description: Se o problema é ao gravar ou ao tocar o disco / If the problem is when burning or playing the disc
+      placeholder: "Gravador USB / USB burner, LG BP250"
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu / What happened
+      description: O que você fez, o que esperava e o que aconteceu / What you did, what you expected and what happened
+    validations:
+      required: true
+  - type: textarea
+    id: registro
+    attributes:
+      label: Registro (opcional) / Log (optional)
+      description: O texto da janela Build, se houver / The Build window's text, if any. Não cole caminhos ou nomes que você não queira públicos / Don't paste paths or names you don't want public.
+      render: text

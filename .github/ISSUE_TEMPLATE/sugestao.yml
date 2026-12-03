@@ -1,0 +1,10 @@
+name: Sugestão / Suggestion
+description: Uma ideia para o Bolacha Studio / An idea for Bolacha Studio
+labels: ["sugestão"]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Sugestão / Suggestion
+    validations:
+      required: true
