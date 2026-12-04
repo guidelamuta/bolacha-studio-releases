@@ -13,7 +13,7 @@
 - DVD (NTSC or PAL) and Blu-ray (1080p and 1080i), with menus that work on a living-room player
 - Menus from the library or from a layered `.psd`; buttons made automatically for each timeline or chapter
 - Several sound and subtitle tracks per timeline, each with its language; buttons that switch sound and subtitles
-- A flowchart of the links, Check Project and a virtual remote to test before burning
+- A flowchart of the links, Disc Check (it even flags tracks with no language) and a virtual remote to test before burning
 - Builds the folder (VIDEO_TS or BDMV), an `.iso` image or burns straight to disc, checking it file by file
 
 ## Download and install

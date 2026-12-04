@@ -13,7 +13,7 @@
 - DVD (NTSC ou PAL) e Blu-ray (1080p e 1080i), com menus que funcionam no aparelho da sala
 - Menus da biblioteca ou de um `.psd` em camadas; botões criados sozinhos para cada timeline ou capítulo
 - Várias trilhas de som e de legendas por timeline, com idioma; botões que trocam o som e a legenda
-- Flowchart das ligações, Check Project e um controle remoto virtual para testar antes de gravar
+- Flowchart das ligações, Disc Check (que avisa até faixa sem idioma) e um controle remoto virtual para testar antes de gravar
 - Gera a pasta (VIDEO_TS ou BDMV), a imagem `.iso` ou grava direto no disco, conferindo arquivo por arquivo
 
 ## Baixar e instalar
