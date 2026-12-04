@@ -1,5 +1,20 @@
 # Bolacha Studio — histórico de versões / version history
 
+## 2.3 — 2026-12-04
+
+- Janela mais simples: saiu a barra de passos; o topo tem Desfazer, Refazer, + Add (importar e todo "Novo…"), Preview, o disco, a contagem de problemas e Find a Command.
+- *Simpler window: the step bar is gone; the top bar is Undo, Redo, + Add (every import and New…), Preview, the disc, the problem count and Find a Command.*
+- A esquerda agora tem Project (arquivos, menus, timelines e playlists numa lista só, com durações) e Build. As configurações do disco abrem em Properties pelo selo do disco.
+- *The left side is now Project (files, menus, timelines and playlists in one list, with durations) and Build. Disc settings open in Properties from the disc badge.*
+- A barra do editor de menu cabe numa linha; alinhar, espaçar e igualar tamanhos estão no menu Object, e Safe Area / Arrow Key Paths / Snap no menu View.
+- *The menu editor's toolbar fits on one row; align, space evenly and same size are in the Object menu, Safe Area / Arrow Key Paths / Snap in View.*
+- O Disc Check ganhou a checagem Languages and Names: faixas de som e de legenda sem idioma, códigos de idioma desconhecidos, disco ainda chamado UNTITLED_DISC e timelines longas sem capítulos.
+- *Disc Check has a new check, Languages and Names: sound and subtitle tracks with no language, unknown language codes, a disc still named UNTITLED_DISC, and long timelines with no chapters.*
+- Revisão completa de valores e textos: limites, predefinições, rótulos e visuais da biblioteca agora são escolhas e nomes nossos. Menus .psd em camadas marcam as camadas com [Button] e [Highlight].
+- *Full review of values and wording: limits, presets, labels and library looks now use our own choices and names. Layered .psd menus mark their layers with [Button] and [Highlight].*
+- Saíram ajustes que não faziam nada (proteção contra cópia, dois lados, quebra de camada manual). Projetos antigos abrem; um visual antigo da biblioteca abre como Plain.
+- *Settings that did nothing were removed (copy protection, two sides, manual layer break). Older projects open; an old library look opens as Plain.*
+
 ## 2.2 — 2026-12-03
 
 - Ícone novo: a bolacha-disco num quadrado azul de vidro, com o anel do miolo mais liso.

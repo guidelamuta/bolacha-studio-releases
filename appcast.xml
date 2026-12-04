@@ -4,23 +4,31 @@
     <title>Bolacha Studio</title>
     <language>en</language>
     <item>
-      <title>Bolacha Studio 2.2</title>
-      <pubDate>Thu, 03 Dec 2026 23:28:47 +0000</pubDate>
-      <sparkle:version>2.2</sparkle:version>
-      <sparkle:shortVersionString>2.2</sparkle:shortVersionString>
+      <title>Bolacha Studio 2.3</title>
+      <pubDate>Fri, 04 Dec 2026 05:31:04 +0000</pubDate>
+      <sparkle:version>2.3</sparkle:version>
+      <sparkle:shortVersionString>2.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Bolacha Studio 2.2</p>
+      <description><![CDATA[<p>Bolacha Studio 2.3</p>
 <ul>
-<li>New icon: the biscuit-disc on a night-blue glass square, with a smoother centre ring.</li>
-<li>Licence and privacy audit reviewed; no change to how discs are built or burned.</li>
+<li>Simpler window: the step bar is gone; the top bar is Undo, Redo, + Add (every import and New…), Preview, the disc, the problem count and Find a Command.</li>
+<li>The left side is now Project (files, menus, timelines and playlists in one list, with durations) and Build. Disc settings open in Properties from the disc badge.</li>
+<li>The menu editor&#x27;s toolbar fits on one row; align, space evenly and same size are in the Object menu, Safe Area / Arrow Key Paths / Snap in View.</li>
+<li>Disc Check has a new check, Languages and Names: sound and subtitle tracks with no language, unknown language codes, a disc still named UNTITLED_DISC, and long timelines with no chapters.</li>
+<li>Full review of values and wording: limits, presets, labels and library looks now use our own choices and names. Layered .psd menus mark their layers with [Button] and [Highlight].</li>
+<li>Settings that did nothing were removed (copy protection, two sides, manual layer break). Older projects open; an old library look opens as Plain.</li>
 </ul>
-<p>Bolacha Studio 2.2</p>
+<p>Bolacha Studio 2.3</p>
 <ul>
-<li>Ícone novo: a bolacha-disco num quadrado azul de vidro, com o anel do miolo mais liso.</li>
-<li>Auditoria de licenças e privacidade revisada; nada muda na geração nem na gravação dos discos.</li>
+<li>Janela mais simples: saiu a barra de passos; o topo tem Desfazer, Refazer, + Add (importar e todo &quot;Novo…&quot;), Preview, o disco, a contagem de problemas e Find a Command.</li>
+<li>A esquerda agora tem Project (arquivos, menus, timelines e playlists numa lista só, com durações) e Build. As configurações do disco abrem em Properties pelo selo do disco.</li>
+<li>A barra do editor de menu cabe numa linha; alinhar, espaçar e igualar tamanhos estão no menu Object, e Safe Area / Arrow Key Paths / Snap no menu View.</li>
+<li>O Disc Check ganhou a checagem Languages and Names: faixas de som e de legenda sem idioma, códigos de idioma desconhecidos, disco ainda chamado UNTITLED_DISC e timelines longas sem capítulos.</li>
+<li>Revisão completa de valores e textos: limites, predefinições, rótulos e visuais da biblioteca agora são escolhas e nomes nossos. Menus .psd em camadas marcam as camadas com [Button] e [Highlight].</li>
+<li>Saíram ajustes que não faziam nada (proteção contra cópia, dois lados, quebra de camada manual). Projetos antigos abrem; um visual antigo da biblioteca abre como Plain.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2.2/BolachaStudio-2.2.dmg" length="6835745" type="application/octet-stream"
-                 sparkle:edSignature="/j67SoogR7yaLl5w1eUs4WUUxu2B+LB6CPDD/UONlghDpo1gd3o3+UbMvU9YxKZrYswvzyMKg3kKlEbQ3A9fBg=="/>
+      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2.3/BolachaStudio-2.3.dmg" length="6780789" type="application/octet-stream"
+                 sparkle:edSignature="kOBjliUz8hBHWYBOrDs1mmZTjsQeseEppcOFjmAqJB/A34nunvGWrtKhl9RYim1INoPMULYUayrOuT9uNPLzAw=="/>
     </item>
   </channel>
 </rss>

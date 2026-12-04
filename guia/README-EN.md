@@ -45,7 +45,7 @@ whether to install it; it updates itself and opens again. To check right away: m
 5. **Link the buttons:** in **Properties → Goes to**, by dragging a timeline onto a button, or by
    pulling links in the **Flowchart**.
 6. **Choose First Play**, what starts when the disc goes in (usually the main menu).
-7. **Check Project** lists broken links and other problems and takes you to each one.
+7. **Disc Check** lists broken links and other problems and takes you to each one.
 8. **Preview** tries the disc with the virtual remote. Then **Build** writes the folder, the image
    or burns the disc.
 
@@ -54,9 +54,9 @@ shortcuts.
 
 ## Layered menus (.psd)
 
-A layered `.psd` becomes a menu: each group named `(+) Name` is a button, the `(=1)`, `(=2)`,
-`(=3)` layers inside it are its highlight (the colour that lights up when the button is chosen),
-and every other visible layer is the background. After editing the file, **Update from Layered
+A layered `.psd` becomes a menu: each group named `[Button] Name` is a button, the `[Highlight]`
+layers inside it are its highlight (the shape that lights up when the button is chosen), and
+every other visible layer is the background. After editing the file, **Update from Layered
 File** brings the changes in and keeps the links. **Help → Layered Menu Sample** makes a ready
 sample to open in your image editor.
 

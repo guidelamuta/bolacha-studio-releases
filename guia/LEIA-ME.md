@@ -46,7 +46,7 @@ avança:
 5. **Ligue os botões:** em **Properties → Goes to**, arrastando uma timeline para o botão, ou
    puxando as ligações no **Flowchart**.
 6. **Escolha o First Play**, o que toca quando o disco entra (normalmente o menu principal).
-7. **Check Project** lista ligações quebradas e outros problemas e leva até cada um.
+7. **Disc Check** lista ligações quebradas e outros problemas e leva até cada um.
 8. **Preview** testa o disco com o controle remoto virtual. Depois, **Build** gera a pasta, a
    imagem ou grava o disco.
 
@@ -55,8 +55,8 @@ os atalhos.
 
 ## Menus em camadas (.psd)
 
-Um `.psd` em camadas vira um menu: cada grupo chamado `(+) Nome` é um botão, as camadas `(=1)`,
-`(=2)`, `(=3)` dentro dele são o destaque (a cor que acende quando o botão é escolhido), e as
+Um `.psd` em camadas vira um menu: cada grupo chamado `[Button] Nome` é um botão, as camadas
+`[Highlight]` dentro dele são o destaque (a forma que acende quando o botão é escolhido), e as
 outras camadas visíveis formam o fundo. Depois de editar o arquivo, **Update from Layered File**
 traz as mudanças e mantém as ligações. **Help → Layered Menu Sample** gera um exemplo pronto para
 abrir no seu editor de imagens.

@@ -18,7 +18,7 @@
 
 ## Download and install
 
-- **Download:** [version 2.2 (.dmg)](https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2.2/BolachaStudio-2.2.dmg) · [release page](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2.2)
+- **Download:** [version 2.3 (.dmg)](https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2.3/BolachaStudio-2.3.dmg) · [release page](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2.3)
 - **Requirements:** Apple silicon Mac · macOS 14 (Sonoma) or later · a DVD or Blu-ray burner to burn discs
 - **First launch:** the app is not verified by Apple: on macOS 15 or later, try to open it and then go to *System Settings → Privacy & Security → Open Anyway*; on macOS 14, right-click → *Open*. Or in Terminal: `xattr -dr com.apple.quarantine "/Applications/Bolacha Studio.app"`. [Step by step](#install)
 - **Updates:** automatic, from the Help menu → *Check for Updates…*
