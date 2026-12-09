@@ -1,5 +1,14 @@
 # Bolacha Studio — histórico de versões / version history
 
+## 2.4 — 2026-12-09
+
+- O Bolacha Studio agora é software livre sob a Licença Pública Geral Affero GNU (AGPL), versão 3: a licença está em Help › About and Credits e nos guias.
+- *Bolacha Studio is now free software under the GNU Affero General Public License, version 3: the licence is in Help › About and Credits and in the guides.*
+- O código-fonte de cada versão é publicado ao lado do .dmg, na página da versão.
+- *The source code of each version is published beside the .dmg, on the release page.*
+- Nada muda na geração nem na gravação dos discos.
+- *No change to how discs are built or burned.*
+
 ## 2.3 — 2026-12-04
 
 - Janela mais simples: saiu a barra de passos; o topo tem Desfazer, Refazer, + Add (importar e todo "Novo…"), Preview, o disco, a contagem de problemas e Find a Command.

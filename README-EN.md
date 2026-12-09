@@ -18,7 +18,7 @@
 
 ## Download and install
 
-- **Download:** [version 2.3 (.dmg)](https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2.3/BolachaStudio-2.3.dmg) · [release page](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2.3)
+- **Download:** [version 2.4 (.dmg)](https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2.4/BolachaStudio-2.4.dmg) · [release page](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2.4)
 - **Requirements:** Apple silicon Mac · macOS 14 (Sonoma) or later · a DVD or Blu-ray burner to burn discs
 - **First launch:** the app is not verified by Apple: on macOS 15 or later, try to open it and then go to *System Settings → Privacy & Security → Open Anyway*; on macOS 14, right-click → *Open*. Or in Terminal: `xattr -dr com.apple.quarantine "/Applications/Bolacha Studio.app"`. [Step by step](#install)
 - **Updates:** automatic, from the Help menu → *Check for Updates…*
@@ -68,7 +68,7 @@ the disc type and what happened.
 Bolacha Studio © 2026 Guilherme Delamuta is free software under the [GNU Affero General Public License, version 3](LICENSE):
 you may use, copy, change and share it, and whoever shares a changed version, or offers it to others over a
 network, must share its source code under the same licence. It comes with no warranty. The source code of each
-version sits beside the `.dmg`, on its [release page](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2.3) (`BolachaStudio-<version>-source.zip`).
+version sits beside the `.dmg`, on its [release page](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2.4) (`BolachaStudio-<version>-source.zip`).
 
 Bolacha Studio runs free programs to encode video and write discs, all built from their official source and
 downloaded by the app from the [`tools`](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/tools)

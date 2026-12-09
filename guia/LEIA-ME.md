@@ -116,6 +116,15 @@ As licenças das bibliotecas usadas pelo próprio app estão em
 - Para gravar discos: um gravador de DVD ou Blu-ray ligado ao Mac.
 - Proteção contra cópia (CSS, AACS) não é aplicada; ela só é feita por fábricas licenciadas.
 
+## Licença
+
+Bolacha Studio © 2026 Guilherme Delamuta é software livre sob a Licença Pública Geral Affero GNU
+(AGPL), versão 3
+(o arquivo `LICENSE`, também em **Help → About and Credits**): você pode usar, copiar, modificar e
+compartilhar, e quem compartilhar uma versão modificada, ou oferecê-la a outras pessoas pela rede,
+precisa compartilhar o código-fonte sob a mesma licença. Não há garantia. O código-fonte de cada versão está na página da versão, no GitHub
+(`BolachaStudio-<versão>-source.zip`).
+
 ## Créditos
 
 O Bolacha Studio é feito com programas e bibliotecas livres. **Help → About and Credits** mostra a

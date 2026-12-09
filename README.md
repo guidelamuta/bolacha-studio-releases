@@ -18,7 +18,7 @@
 
 ## Baixar e instalar
 
-- **Baixar:** [versão 2.3 (.dmg)](https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2.3/BolachaStudio-2.3.dmg) · [página da versão](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2.3)
+- **Baixar:** [versão 2.4 (.dmg)](https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2.4/BolachaStudio-2.4.dmg) · [página da versão](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2.4)
 - **Requisitos:** Mac com chip Apple · macOS 14 (Sonoma) ou mais novo · gravador de DVD ou Blu-ray para gravar discos
 - **Primeira abertura:** o app não é verificado pela Apple: no macOS 15 ou mais novo, tente abrir e depois vá em *Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*; no macOS 14, botão direito → *Abrir*. Ou no Terminal: `xattr -dr com.apple.quarantine "/Applications/Bolacha Studio.app"`. [Passo a passo](#instalar)
 - **Atualizações:** automáticas, pelo menu Help → *Check for Updates…*
@@ -68,7 +68,7 @@ o tipo de disco e o que aconteceu.
 Bolacha Studio © 2026 Guilherme Delamuta é software livre sob a [Licença Pública Geral Affero GNU (AGPL), versão 3](LICENSE):
 você pode usar, copiar, modificar e compartilhar, e quem compartilhar uma versão modificada, ou oferecê-la a
 outras pessoas pela rede, precisa compartilhar o código-fonte sob a mesma licença. Não há garantia. O código-fonte
-de cada versão fica ao lado do `.dmg`, na [página da versão](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2.3) (`BolachaStudio-<versão>-source.zip`).
+de cada versão fica ao lado do `.dmg`, na [página da versão](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2.4) (`BolachaStudio-<versão>-source.zip`).
 
 O Bolacha Studio usa programas livres para codificar o vídeo e escrever os discos, todos compilados a partir do
 código-fonte oficial e baixados pelo app da Release [`tools`](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/tools),

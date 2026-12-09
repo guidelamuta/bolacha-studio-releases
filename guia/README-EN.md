@@ -114,6 +114,15 @@ The licences of the libraries built into the app are in
 - To burn discs: a DVD or Blu-ray burner connected to the Mac.
 - Copy protection (CSS, AACS) is not applied; only licensed replication plants can apply it.
 
+## Licence
+
+Bolacha Studio © 2026 Guilherme Delamuta is free software under the GNU Affero General Public
+License, version 3 (the `LICENSE` file, also in **Help → About and Credits**): you may use, copy, change and
+share it, and whoever shares a changed version, or offers it to others over a network, must share its source
+code under the same licence.
+It comes with no warranty. The source code of each version is on its release page on GitHub
+(`BolachaStudio-<version>-source.zip`).
+
 ## Credits
 
 Bolacha Studio is made with free programs and libraries. **Help → About and Credits** shows the
