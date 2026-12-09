@@ -65,6 +65,11 @@ o tipo de disco e o que aconteceu.
 
 ## Licenças e créditos
 
+Bolacha Studio © 2026 Guilherme Delamuta é software livre sob a [Licença Pública Geral Affero GNU (AGPL), versão 3](LICENSE):
+você pode usar, copiar, modificar e compartilhar, e quem compartilhar uma versão modificada, ou oferecê-la a
+outras pessoas pela rede, precisa compartilhar o código-fonte sob a mesma licença. Não há garantia. O código-fonte
+de cada versão fica ao lado do `.dmg`, na [página da versão](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2.3) (`BolachaStudio-<versão>-source.zip`).
+
 O Bolacha Studio usa programas livres para codificar o vídeo e escrever os discos, todos compilados a partir do
 código-fonte oficial e baixados pelo app da Release [`tools`](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/tools),
 que também traz o `disc-tools-3-sources.zip` (o código-fonte completo, a alteração no tsMuxeR e os scripts de compilação):
@@ -79,7 +84,7 @@ que também traz o `disc-tools-3-sources.zip` (o código-fonte completo, a alter
 - **Sparkle** (Sparkle Project) — MIT
 
 Os avisos completos estão em **Help → About and Credits**, no `Licenses.txt` dentro do app e na pasta `LICENSES`
-das ferramentas. O app não coleta dados pessoais. Este repositório não tem código-fonte do app.
+das ferramentas. O app não coleta dados pessoais. Este repositório guarda os instaladores e a página; o código-fonte vai em cada versão.
 
 ## Termos de uso e marcas
 

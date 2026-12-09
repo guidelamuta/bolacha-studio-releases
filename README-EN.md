@@ -65,6 +65,11 @@ the disc type and what happened.
 
 ## Licences and credits
 
+Bolacha Studio © 2026 Guilherme Delamuta is free software under the [GNU Affero General Public License, version 3](LICENSE):
+you may use, copy, change and share it, and whoever shares a changed version, or offers it to others over a
+network, must share its source code under the same licence. It comes with no warranty. The source code of each
+version sits beside the `.dmg`, on its [release page](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2.3) (`BolachaStudio-<version>-source.zip`).
+
 Bolacha Studio runs free programs to encode video and write discs, all built from their official source and
 downloaded by the app from the [`tools`](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/tools)
 release, which also holds `disc-tools-3-sources.zip` (the complete source, the tsMuxeR change and the build scripts):
@@ -79,7 +84,7 @@ release, which also holds `disc-tools-3-sources.zip` (the complete source, the t
 - **Sparkle** (Sparkle Project) — MIT
 
 The full notices are in **Help → About and Credits**, in `Licenses.txt` inside the app and in the tools'
-`LICENSES` folder. The app collects no personal data. This repository has no source code of the app.
+`LICENSES` folder. The app collects no personal data. This repository holds the installers and the page; the source code comes with each version.
 
 ## Terms of use and trademarks
 
