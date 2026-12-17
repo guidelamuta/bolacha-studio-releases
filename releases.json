@@ -1,13 +1,13 @@
 [
   {
     "name": "Bolacha Studio",
-    "version": "2.4",
-    "short": "2.4",
+    "version": "2026.12.17",
+    "short": "2026.12.17",
     "minos": "14.0",
-    "url": "https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2.4/BolachaStudio-2.4.dmg",
-    "length": 6790818,
-    "signature": "lWPnRVwJXUf7rovTEyuoSPSiC2Ye4u9fFqkolmvkkgRE6ZBzQDHqPKxRl30qv7LDIesGusMqGKEnpmbPsSDTDw==",
-    "notes": "<p>Bolacha Studio 2.4</p>\n<ul>\n<li>Bolacha Studio is now free software under the GNU Affero General Public License, version 3: the licence is in Help › About and Credits and in the guides.</li>\n<li>The source code of each version is published beside the .dmg, on the release page.</li>\n<li>No change to how discs are built or burned.</li>\n</ul>\n<p>Bolacha Studio 2.4</p>\n<ul>\n<li>O Bolacha Studio agora é software livre sob a Licença Pública Geral Affero GNU (AGPL), versão 3: a licença está em Help › About and Credits e nos guias.</li>\n<li>O código-fonte de cada versão é publicado ao lado do .dmg, na página da versão.</li>\n<li>Nada muda na geração nem na gravação dos discos.</li>\n</ul>",
-    "date": "Wed, 09 Dec 2026 16:25:46 +0000"
+    "url": "https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.17/BolachaStudio-2026.12.17.dmg",
+    "length": 5691565,
+    "signature": "l8PMJJFnocMyTeDZtvfbgMZ03wkvrLWB81f//8b7gnM8VWFHuLXLWlm9rksB3CWRqpzkLItoYYzwuFPxP+DWDA==",
+    "notes": "<p>English:</p>\n<ul>\n<li>Bolacha Studio 3.0: a new native Mac window, in English or Portuguese, in the system&#x27;s colours; the engine that makes the disc is the same.</li>\n<li>Seven pages in the sidebar, one per step: Project, Timelines, Menus, Flow, Disc, Preview and Build; the sidebar card always shows disc space and Disc Check.</li>\n<li>2.x projects open in 3.0, layered-menu pictures and prepared copies included.</li>\n<li>The app&#x27;s files (menu templates, layered menus, auto-saves, prepared copies, the sample) now live in Documents/Bolacha Studio; the disc tools and settings stay where they were.</li>\n<li>Quitting while a disc is being built or burned asks first.</li>\n</ul>\n<p>Português:</p>\n<ul>\n<li>Bolacha Studio 3.0: janela nova, nativa do Mac, em português ou inglês, nas cores do sistema; o motor que faz o disco é o mesmo.</li>\n<li>Sete páginas na barra lateral, uma por etapa: Projeto, Timelines, Menus, Fluxo, Disco, Preview e Gerar; o cartão da barra mostra o espaço no disco e o Disc Check o tempo todo.</li>\n<li>Os projetos da 2.x abrem na 3.0, com as imagens dos menus em camadas e as cópias preparadas.</li>\n<li>Os arquivos do app (modelos de menu, menus em camadas, salvamentos automáticos, cópias preparadas, o exemplo) ficam em Documentos/Bolacha Studio; as ferramentas de disco e os ajustes continuam onde estavam.</li>\n<li>Sair enquanto um disco está sendo gerado ou gravado pergunta antes.</li>\n</ul>",
+    "date": "Thu, 17 Dec 2026 09:22:06 +0000"
   }
 ]

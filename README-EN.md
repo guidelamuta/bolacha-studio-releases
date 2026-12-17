@@ -6,7 +6,7 @@
 
 [Português](README.md) · [Full guide](guia/README-EN.md) · [Version history](CHANGELOG.md)
 
-![Bolacha Studio](assets/bolacha-studio.png)
+![Bolacha Studio](assets/bolacha-studio-en.png)
 
 ## Features
 
@@ -18,10 +18,10 @@
 
 ## Download and install
 
-- **Download:** [version 2.4 (.dmg)](https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2.4/BolachaStudio-2.4.dmg) · [release page](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2.4)
+- **Download:** [version 2026.12.17 (.dmg)](https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.17/BolachaStudio-2026.12.17.dmg) · [release page](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2026.12.17)
 - **Requirements:** Apple silicon Mac · macOS 14 (Sonoma) or later · a DVD or Blu-ray burner to burn discs
 - **First launch:** the app is not verified by Apple: on macOS 15 or later, try to open it and then go to *System Settings → Privacy & Security → Open Anyway*; on macOS 14, right-click → *Open*. Or in Terminal: `xattr -dr com.apple.quarantine "/Applications/Bolacha Studio.app"`. [Step by step](#install)
-- **Updates:** automatic, from the Help menu → *Check for Updates…*
+- **Updates:** automatic, or from the Bolacha Studio menu → *Check for Updates…*
 - **Support:** like the app? [A coffee via Buy Me a Coffee](https://buymeacoffee.com/guidelamuta) — optional, the app stays free
 
 The `.dmg` contains the app, the Applications shortcut, the Portuguese (`LEIA-ME.md`) and English (`README-EN.md`) guides.
@@ -48,7 +48,7 @@ The `.dmg` contains the app, the Applications shortcut, the Portuguese (`LEIA-ME
 
 ## Updates
 
-The app updates itself: it looks for a new version once a day (or from the Help menu → *Check for Updates…*).
+The app updates itself: it looks for a new version once a day (or from the Bolacha Studio menu → *Check for Updates…*).
 Every update is signed (EdDSA) and the app only installs what carries the matching signature. `appcast.xml` in
 this folder is the feed it checks, and the [version history](CHANGELOG.md) says what changed in each one.
 
@@ -68,7 +68,7 @@ the disc type and what happened.
 Bolacha Studio © 2026 Guilherme Delamuta is free software under the [GNU Affero General Public License, version 3](LICENSE):
 you may use, copy, change and share it, and whoever shares a changed version, or offers it to others over a
 network, must share its source code under the same licence. It comes with no warranty. The source code of each
-version sits beside the `.dmg`, on its [release page](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2.4) (`BolachaStudio-<version>-source.zip`).
+version sits beside the `.dmg`, on its [release page](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2026.12.17) (`BolachaStudio-<version>-source.zip`).
 
 Bolacha Studio runs free programs to encode video and write discs, all built from their official source and
 downloaded by the app from the [`tools`](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/tools)
@@ -79,11 +79,12 @@ release, which also holds `disc-tools-3-sources.zip` (the complete source, the t
 - **tsMuxeR** (its contributors) — Apache 2.0
 - **cdrecord / cdrtools** (Joerg Schilling) — CDDL 1.0
 - **libpng** — libpng licence · **FreeType** — FreeType licence (portions of this software are copyright © The FreeType Project, www.freetype.org)
-- **egui, eframe** (Emil Ernerfeldt and contributors) and about 150 other Rust libraries — MIT, Apache 2.0, Zlib, ISC, BSD
-- **Ubuntu Light** (Canonical, Ubuntu Font Licence) · **Hack** (MIT) · **Noto Emoji** (OFL) · **emoji-icon-font** (MIT)
+- About 65 Rust libraries in the engine (**image**, **psd**, **rodio**, **serde**, **ab_glyph** and others) — MIT, Apache 2.0, Zlib, ISC, BSD
+- **Ubuntu Light** (Canonical, Ubuntu Font Licence), the text of menus and subtitles when no font is chosen
+- **OndaKit** (the window's base) — AGPL 3
 - **Sparkle** (Sparkle Project) — MIT
 
-The full notices are in **Help → About and Credits**, in `Licenses.txt` inside the app and in the tools'
+The full notices are in **Help → Credits** and **Help → Licences**, in `LICENCAS-TERCEIROS.txt` inside the app and in the tools'
 `LICENSES` folder. The app collects no personal data. This repository holds the installers and the page; the source code comes with each version.
 
 ## Terms of use and trademarks

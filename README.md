@@ -13,15 +13,15 @@
 - DVD (NTSC ou PAL) e Blu-ray (1080p e 1080i), com menus que funcionam no aparelho da sala
 - Menus da biblioteca ou de um `.psd` em camadas; botões criados sozinhos para cada timeline ou capítulo
 - Várias trilhas de som e de legendas por timeline, com idioma; botões que trocam o som e a legenda
-- Flowchart das ligações, Disc Check (que avisa até faixa sem idioma) e um controle remoto virtual para testar antes de gravar
+- Fluxo das ligações, Disc Check (que avisa até faixa sem idioma) e um controle remoto virtual para testar antes de gravar
 - Gera a pasta (VIDEO_TS ou BDMV), a imagem `.iso` ou grava direto no disco, conferindo arquivo por arquivo
 
 ## Baixar e instalar
 
-- **Baixar:** [versão 2.4 (.dmg)](https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2.4/BolachaStudio-2.4.dmg) · [página da versão](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2.4)
+- **Baixar:** [versão 2026.12.17 (.dmg)](https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.17/BolachaStudio-2026.12.17.dmg) · [página da versão](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2026.12.17)
 - **Requisitos:** Mac com chip Apple · macOS 14 (Sonoma) ou mais novo · gravador de DVD ou Blu-ray para gravar discos
 - **Primeira abertura:** o app não é verificado pela Apple: no macOS 15 ou mais novo, tente abrir e depois vá em *Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*; no macOS 14, botão direito → *Abrir*. Ou no Terminal: `xattr -dr com.apple.quarantine "/Applications/Bolacha Studio.app"`. [Passo a passo](#instalar)
-- **Atualizações:** automáticas, pelo menu Help → *Check for Updates…*
+- **Atualizações:** automáticas, ou pelo menu Bolacha Studio → *Verificar atualizações…*
 - **Apoie:** gostou do app? [Um café pelo Buy Me a Coffee](https://buymeacoffee.com/guidelamuta) — opcional, o app continua gratuito
 
 O `.dmg` traz o app, o atalho para Applications, o guia em português (`LEIA-ME.md`) e em inglês (`README-EN.md`).
@@ -48,14 +48,14 @@ O `.dmg` traz o app, o atalho para Applications, o guia em português (`LEIA-ME.
 
 ## Atualizações
 
-O app se atualiza sozinho: procura versão nova uma vez por dia (ou pelo menu Help → *Check for Updates…*).
+O app se atualiza sozinho: procura versão nova uma vez por dia (ou pelo menu Bolacha Studio → *Verificar atualizações…*).
 Cada atualização é assinada (EdDSA), e o app só instala o que tiver a assinatura certa. O `appcast.xml` desta
 pasta é o feed que ele consulta, e o [histórico de versões](CHANGELOG.md) diz o que mudou em cada uma.
 
 ## Apoie
 
 O Bolacha Studio é gratuito e continua gratuito. Se ele ajuda no seu trabalho, você pode apoiar com um café:
-[buymeacoffee.com/guidelamuta](https://buymeacoffee.com/guidelamuta) (também em Help → *Support Bolacha Studio*).
+[buymeacoffee.com/guidelamuta](https://buymeacoffee.com/guidelamuta) (também em Ajuda → *Apoiar o Bolacha Studio*).
 A doação é um presente: não compra licença, recurso nem suporte.
 
 ## Problemas e sugestões
@@ -68,7 +68,7 @@ o tipo de disco e o que aconteceu.
 Bolacha Studio © 2026 Guilherme Delamuta é software livre sob a [Licença Pública Geral Affero GNU (AGPL), versão 3](LICENSE):
 você pode usar, copiar, modificar e compartilhar, e quem compartilhar uma versão modificada, ou oferecê-la a
 outras pessoas pela rede, precisa compartilhar o código-fonte sob a mesma licença. Não há garantia. O código-fonte
-de cada versão fica ao lado do `.dmg`, na [página da versão](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2.4) (`BolachaStudio-<versão>-source.zip`).
+de cada versão fica ao lado do `.dmg`, na [página da versão](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2026.12.17) (`BolachaStudio-<versão>-source.zip`).
 
 O Bolacha Studio usa programas livres para codificar o vídeo e escrever os discos, todos compilados a partir do
 código-fonte oficial e baixados pelo app da Release [`tools`](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/tools),
@@ -79,11 +79,12 @@ que também traz o `disc-tools-3-sources.zip` (o código-fonte completo, a alter
 - **tsMuxeR** (seus colaboradores) — Apache 2.0
 - **cdrecord / cdrtools** (Joerg Schilling) — CDDL 1.0
 - **libpng** — licença libpng · **FreeType** — licença FreeType (partes deste software são copyright © The FreeType Project, www.freetype.org)
-- **egui, eframe** (Emil Ernerfeldt e colaboradores) e cerca de 150 outras bibliotecas Rust — MIT, Apache 2.0, Zlib, ISC, BSD
-- **Ubuntu Light** (Canonical, Ubuntu Font Licence) · **Hack** (MIT) · **Noto Emoji** (OFL) · **emoji-icon-font** (MIT)
+- Cerca de 65 bibliotecas Rust no motor (**image**, **psd**, **rodio**, **serde**, **ab_glyph** e outras) — MIT, Apache 2.0, Zlib, ISC, BSD
+- **Ubuntu Light** (Canonical, Ubuntu Font Licence), o texto de menus e legendas quando nenhuma fonte é escolhida
+- **OndaKit** (a base da janela) — AGPL 3
 - **Sparkle** (Sparkle Project) — MIT
 
-Os avisos completos estão em **Help → About and Credits**, no `Licenses.txt` dentro do app e na pasta `LICENSES`
+Os avisos completos estão em **Ajuda → Créditos** e **Ajuda → Licenças**, no `LICENCAS-TERCEIROS.txt` dentro do app e na pasta `LICENSES`
 das ferramentas. O app não coleta dados pessoais. Este repositório guarda os instaladores e a página; o código-fonte vai em cada versão.
 
 ## Termos de uso e marcas

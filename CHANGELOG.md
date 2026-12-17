@@ -1,5 +1,18 @@
 # Bolacha Studio — histórico de versões / version history
 
+## 2026.12.17 — 2026-12-17
+
+- Bolacha Studio 3.0: janela nova, nativa do Mac, em português ou inglês, nas cores do sistema; o motor que faz o disco é o mesmo.
+- *Bolacha Studio 3.0: a new native Mac window, in English or Portuguese, in the system's colours; the engine that makes the disc is the same.*
+- Sete páginas na barra lateral, uma por etapa: Projeto, Timelines, Menus, Fluxo, Disco, Preview e Gerar; o cartão da barra mostra o espaço no disco e o Disc Check o tempo todo.
+- *Seven pages in the sidebar, one per step: Project, Timelines, Menus, Flow, Disc, Preview and Build; the sidebar card always shows disc space and Disc Check.*
+- Os projetos da 2.x abrem na 3.0, com as imagens dos menus em camadas e as cópias preparadas.
+- *2.x projects open in 3.0, layered-menu pictures and prepared copies included.*
+- Os arquivos do app (modelos de menu, menus em camadas, salvamentos automáticos, cópias preparadas, o exemplo) ficam em Documentos/Bolacha Studio; as ferramentas de disco e os ajustes continuam onde estavam.
+- *The app's files (menu templates, layered menus, auto-saves, prepared copies, the sample) now live in Documents/Bolacha Studio; the disc tools and settings stay where they were.*
+- Sair enquanto um disco está sendo gerado ou gravado pergunta antes.
+- *Quitting while a disc is being built or burned asks first.*
+
 ## 2.4 — 2026-12-09
 
 - O Bolacha Studio agora é software livre sob a Licença Pública Geral Affero GNU (AGPL), versão 3: a licença está em Help › About and Credits e nos guias.

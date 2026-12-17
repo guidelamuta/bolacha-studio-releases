@@ -25,99 +25,120 @@ disc folder (VIDEO_TS or BDMV), an `.iso` image, or burns the disc directly.
 ## Updates
 
 The app looks for a new version once a day. When it finds one, it shows what changed and asks
-whether to install it; it updates itself and opens again. To check right away: menu
-**Help → Check for Updates…**. Save your project before installing an update.
+before installing; it updates itself and opens again. To check now: **Bolacha Studio → Check for
+Updates…**. Save your project before installing an update.
+
+## What's new in 3.0
+
+The window was rebuilt: it is now a native Mac app, in English or Portuguese, in the system's
+colours (light or dark and the accent colour chosen on the Mac). The engine that makes the disc is
+the same as in 2.x.
+
+- **Seven pages** in the sidebar, one per stage: Project, Timelines, Menus, Flow, Disc, Preview and
+  Build. The card at the foot of the sidebar always shows the disc space and Disc Check.
+- **2.x projects open in 3.0.**
+- **App files in Documents:** menu templates, layered menus, auto-saves, prepared copies, the sample
+  and subtitle styles live in **Documents/Bolacha Studio**. On first launch, what was in the app's
+  old folder is moved there. The disc tools and the settings stay where they were.
+- **Gone:** the Console, workspaces, interface size and status-bar tips.
 
 ---
 
 ## How to use
 
-**Help → Getting Started** shows the eight steps and ticks each one off as your project gets there:
+**Help → Getting Started…** shows the eight steps and ticks each one off as the project gets there:
 
-1. **New project:** choose DVD (NTSC or PAL) or Blu-ray.
-2. **Import** the videos, music and pictures (drag them from the Finder onto the window).
-   **Import Folder** turns each video into a timeline, with the subtitles and sound files that share
-   its name.
-3. **Make a timeline** for each video and **add chapters** (the `*` key at the playhead, or
-   **Add Chapters Every…**).
-4. **Make the menus:** pick a look in the **Library**, or import a layered `.psd`
-   (**Menu → Import Layered Menu**). **Make Buttons** makes a button for every timeline or chapter.
-5. **Link the buttons:** in **Properties → Goes to**, by dragging a timeline onto a button, or by
-   pulling links in the **Flowchart**.
-6. **Choose First Play**, what starts when the disc goes in (usually the main menu).
+1. **New project:** on the **Project** page, choose DVD (NTSC or PAL) or Blu-ray, or open the sample
+   (**File → Open the Sample Project**).
+2. **Import** the videos, music and pictures (**Import**, or drag them from the Finder onto the
+   window). **Import Folder…** turns each video into a timeline, with the subtitles and sound that
+   share its name.
+3. **Make a timeline** for each video and **mark the chapters** on the **Timelines** page (the `M`
+   key at the cursor, or one chapter every so many minutes).
+4. **Make the menus** on the **Menus** page: pick a look, use a template, or import a layered `.psd`
+   (**New → Layered Menu (.psd)…**). **Make Buttons…** makes a button for each timeline, playlist or
+   chapter.
+5. **Link the buttons:** in the button's panel (**Goes to**), by dragging a timeline from the **Link
+   by Dragging** list onto the button, or by pulling the links on the **Flow** page.
+6. **Choose what plays first** when the disc goes in (usually the main menu), on the **Disc** page.
 7. **Disc Check** lists broken links and other problems and takes you to each one.
-8. **Preview** tries the disc with the virtual remote. Then **Build** writes the folder, the image
+8. **Preview** tries the disc with the remote. Then the **Build** page makes the folder, the image
    or burns the disc.
 
-**Find a Command** (Cmd+K) finds any command by name. **Help → Keyboard Shortcuts** lists the
-shortcuts.
+**View → Find a Command…** (Cmd+K) finds any command by name, and **Edit → History…** (Cmd+Y) shows
+every change, to go back to any point. The shortcuts are in **Help → Keyboard Shortcuts…**. Auto-save
+(in Settings) keeps a copy of the project every few minutes.
 
 ## Layered menus (.psd)
 
 A layered `.psd` becomes a menu: each group named `[Button] Name` is a button, the `[Highlight]`
-layers inside it are its highlight (the shape that lights up when the button is chosen), and
-every other visible layer is the background. After editing the file, **Update from Layered
-File** brings the changes in and keeps the links. **Help → Layered Menu Sample** makes a ready
-sample to open in your image editor.
+layers inside it are its highlight (the shape that lights up when the button is chosen), and the
+other visible layers make the background. After editing the file, **Menu → Update from Layered
+File** brings the changes in and keeps the links. **Help → Layered Menu Sample…** makes a ready
+example to open in your image editor.
 
 ## Sound, subtitles and languages
 
-- Each timeline takes several sound and subtitle tracks (`.srt`, picture scripts, or `.sup` on
+- Each timeline takes several sound and subtitle tracks (`.srt`, image scripts, or `.sup` on
   Blu-ray), each with its language, written onto the disc.
-- Buttons can switch the sound track and subtitles, for example on a set-up menu or a
-  "With commentary" button.
+- Buttons can switch the sound track and the subtitles, for a setup menu or a "With Commentary"
+  button, say.
 - **Subtitle Style** sets the font, size, colour, outline, shadow and position, the same on DVD and
   Blu-ray.
 
 ## Burning the disc
 
-**Build** writes the disc folder (VIDEO_TS or BDMV) or the `.iso` image, with a progress bar and
-the time left. Each image is opened and checked once it is made. Building again encodes only what
-changed: a film or menu that is the same as last time is used as it is (to encode everything from
-scratch, delete the disc's folder in Movies/Bolacha Studio). The **Burn Disc** window (File
-menu) burns this project, an image or a disc folder, shows the drive and the disc, can do a test
-burn, and checks the burned disc file by file.
+The **Build** page makes the disc folder (VIDEO_TS or BDMV), the `.iso` image or burns the disc,
+with a progress bar and the time left. Every image is opened and checked once it is ready. Building
+again encodes only what changed: a film or menu the same as last time is reused as it is (to encode
+everything from scratch, delete the disc folder, in Movies/Bolacha Studio unless you chose another).
+To burn, the same page burns this project, an image or a disc folder, shows the burner and the disc,
+can do a test burn, and checks the burned disc file by file.
 
 - **More than one burner plugged in:** choose which one under **Burner**.
-- **Burn with:** burns through macOS (the usual way, which reads the disc back at the end) or through
-  **cdrecord**, which talks to the drive directly. cdrecord is for burners macOS can't use, such as
-  some in old USB enclosures that give macOS incomplete answers. When the app spots one of those, it
-  picks cdrecord by itself.
+- **Burn with:** macOS (the usual way, which reads the disc back at the end) or **cdrecord**, which
+  talks to the burner directly. cdrecord is for burners macOS can't use, such as some in old USB
+  enclosures that answer macOS incompletely. When the app spots such a burner, it picks cdrecord by
+  itself.
 
 ## Disc tools
 
-On **first launch**, the app downloads the free tools it uses to encode video and write discs:
-ffmpeg, dvdauthor/spumux, tsMuxeR and cdrecord (about 24 MB, only once; needs internet). The package is
-checked by its fingerprint (SHA-256) before use. **Help → Disc Tools** shows the tools and their
-versions, downloads them again if needed, and opens their licences and source information. Each
-tool keeps its own licence (GPL, Apache, CDDL); the source code of all of them is published beside
-the package, on the downloads page (`disc-tools-3-sources.zip`).
+On **first launch**, the app downloads the free tools it uses to encode the video and write the
+discs: ffmpeg, dvdauthor/spumux, tsMuxeR and cdrecord (about 24 MB, only once; needs the internet).
+The package is checked by its fingerprint (SHA-256) before use. **Help → Disc Tools…** shows the
+tools and their versions, downloads them again if needed and, under **Licences and Source Code**,
+shows their licences and where each one's source code is. Each tool has its own licence (GPL,
+Apache, CDDL); the source code of all of them is published beside the package on the downloads page
+(`disc-tools-3-sources.zip`).
 
-The licences of the libraries built into the app are in
-`Bolacha Studio.app/Contents/Resources/Licenses.txt`.
+The licences of the libraries the app itself uses are in **Help → Licences** (the file
+`Bolacha Studio.app/Contents/Resources/LICENCAS-TERCEIROS.txt`).
 
 ## Command line
 
+The engine that makes the disc lives inside the app and answers from the Terminal (its answers come
+as lines of JSON):
+
 ```
-"/Applications/Bolacha Studio.app/Contents/MacOS/Bolacha Studio" --self-test
-"/Applications/Bolacha Studio.app/Contents/MacOS/Bolacha Studio" --install-tools
-"/Applications/Bolacha Studio.app/Contents/MacOS/Bolacha Studio" --check-disc "<disc folder>" "<image.iso>"
+"/Applications/Bolacha Studio.app/Contents/Resources/engine/bolacha-engine" selftest
+"/Applications/Bolacha Studio.app/Contents/Resources/engine/bolacha-engine" tools --install
 ```
 
-`--self-test` checks the tools and playback and builds a test DVD and Blu-ray (the same as
-**Help → Run Self-Test**). `--install-tools` downloads the disc tools without opening the window.
+`selftest` checks the tools and playback and makes a test DVD and Blu-ray (the same as **Help → Run
+Self-Test…**). `tools --install` downloads the disc tools without opening the window.
 
 ## Requirements
 
-- Mac with Apple silicon and macOS 14 (Sonoma) or later.
-- **On first launch**, the app downloads the disc tools (only once, about 24 MB; needs internet).
+- A Mac with Apple silicon and macOS 14 (Sonoma) or later.
+- **On first launch**, the app downloads the disc tools (only once, about 24 MB; needs the
+  internet).
 - To burn discs: a DVD or Blu-ray burner connected to the Mac.
-- Copy protection (CSS, AACS) is not applied; only licensed replication plants can apply it.
+- Copy protection (CSS, AACS) is not applied; only licensed plants do that.
 
 ## Licence
 
 Bolacha Studio © 2026 Guilherme Delamuta is free software under the GNU Affero General Public
-License, version 3 (the `LICENSE` file, also in **Help → About and Credits**): you may use, copy, change and
+License, version 3 (the `LICENSE` file, also in **Help → Credits**): you may use, copy, change and
 share it, and whoever shares a changed version, or offers it to others over a network, must share its source
 code under the same licence.
 It comes with no warranty. The source code of each version is on its release page on GitHub
@@ -125,20 +146,20 @@ It comes with no warranty. The source code of each version is on its release pag
 
 ## Credits
 
-Bolacha Studio is made with free programs and libraries. **Help → About and Credits** shows the
-list inside the app.
+Bolacha Studio is built with free programs and libraries. **Help → Credits** shows the list inside
+the app.
 
-- **ffmpeg and ffprobe**, by the FFmpeg developers, and **x264**, by the x264 project (GPL 2.0 or later): encode the picture and sound.
+- **ffmpeg and ffprobe**, by the FFmpeg developers, and **x264**, by the x264 project (GPL 2.0 or later): encode the video and sound.
 - **dvdauthor and spumux**, by Scott Smith and contributors (GPL 2.0 or later): put the DVD and its menus together.
-- **tsMuxeR**, by its contributors (Apache 2.0): writes the Blu-ray files.
+- **tsMuxeR**, by its contributors (Apache 2.0): puts the Blu-ray files together.
 - **cdrecord (cdrtools)**, by Joerg Schilling (CDDL 1.0): the second way to burn.
 - **libpng** (libpng licence) and **FreeType** (FreeType licence; portions of this software are copyright © The FreeType Project, www.freetype.org).
-- **egui and eframe**, by Emil Ernerfeldt and contributors, and about 150 other Rust libraries (MIT, Apache 2.0, Zlib, ISC, BSD): the interface and the rest of the app.
-- Interface fonts: **Ubuntu Light** (Canonical, Ubuntu Font Licence), **Hack** (MIT), **Noto Emoji** (OFL) and **emoji-icon-font** (MIT).
-- **Sparkle**, by the Sparkle Project (MIT): automatic updates.
+- About 65 Rust libraries (**image**, **psd**, **rodio**, **serde**, **ab_glyph** and others; MIT, Apache 2.0, Zlib, ISC, BSD): the engine that makes the disc.
+- The **Ubuntu Light** font (Canonical, Ubuntu Font Licence): the text of menus and subtitles when no font is chosen.
+- **OndaKit**, the window's base (AGPL 3), and **Sparkle**, by the Sparkle Project (MIT): automatic updates.
 
-The full notices of each piece are in `Licenses.txt` inside the app and in the disc tools'
-`LICENSES` folder.
+The full notices of each piece are in the `LICENCAS-TERCEIROS.txt` file inside the app and in the
+disc tools' `LICENSES` folder.
 
 ## Support
 
