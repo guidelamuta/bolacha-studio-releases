@@ -1,5 +1,10 @@
 # Bolacha Studio — histórico de versões / version history
 
+## 2026.12.17-3 — 2026-12-17
+
+- Desfazer até o ponto em que o projeto foi aberto ou salvo não conta mais como mudança, então fechar não pergunta se quer salvar.
+- *Undoing back to the point where the project was opened or saved no longer counts as a change, so closing doesn't ask to save.*
+
 ## 2026.12.17-2 — 2026-12-17
 
 - Se o app fechar de repente durante a geração de um disco, os codificadores que ele começou agora param junto, em vez de continuar rodando escondidos.

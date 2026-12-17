@@ -1,13 +1,13 @@
 [
   {
     "name": "Bolacha Studio",
-    "version": "2026.12.17.2",
-    "short": "2026.12.17-2",
+    "version": "2026.12.17.3",
+    "short": "2026.12.17-3",
     "minos": "14.0",
-    "url": "https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.17-2/BolachaStudio-2026.12.17-2.dmg",
-    "length": 5691115,
-    "signature": "TcaqijHsFq8giwU4dCdVI0hdsc35eum+7II3yynrSaB53g7qEX/1Zn7o4nle8A8FRjAihDETpfQLKH6xCQ7TAA==",
-    "notes": "<p>English:</p>\n<ul>\n<li>If the app quits unexpectedly while a disc is being built, the encoders it started now stop too, instead of running on in the background.</li>\n<li>Prepare for Disc Now: copies from two projects with a file of the same name no longer overwrite each other, and a copy that finishes after another project was opened no longer lands in it.</li>\n<li>Forget the Prepared Copy keeps the copy until the project is closed, so Undo can still use it; then it goes to the Trash.</li>\n<li>Quitting during a build or burn asks about the job first, then about unsaved changes.</li>\n<li>The Build page warns when files are missing (without the video only the authoring files are made; without a sound file the track is silent), with a Locate button.</li>\n<li>A copy of the app still named Discwright or Bolacha, opened by double-clicking a project, renames itself and opens that project.</li>\n<li>Smaller fixes: chapter edits, auto-saves of an untitled project, licence notes and Credits wording.</li>\n</ul>\n<p>Português:</p>\n<ul>\n<li>Se o app fechar de repente durante a geração de um disco, os codificadores que ele começou agora param junto, em vez de continuar rodando escondidos.</li>\n<li>Preparar para o disco agora: as cópias de dois projetos com um arquivo de mesmo nome não se sobrescrevem mais, e uma cópia que termina depois de abrir outro projeto não cai nele.</li>\n<li>Esquecer a cópia preparada guarda a cópia até o projeto ser fechado, então o Desfazer ainda consegue usá-la; depois ela vai para o Lixo.</li>\n<li>Sair durante uma geração ou gravação pergunta primeiro sobre o trabalho, depois sobre as mudanças não salvas.</li>\n<li>A página Gerar avisa quando há arquivos faltando (sem o vídeo, só os arquivos de autoria; sem um som, a faixa fica em silêncio), com um botão Localizar.</li>\n<li>Uma cópia do app ainda chamada Discwright ou Bolacha, aberta com duplo clique num projeto, se renomeia e abre esse projeto.</li>\n<li>Correções menores: edição de capítulos, salvamentos automáticos de projeto sem nome, textos de licenças e Créditos.</li>\n</ul>",
-    "date": "Thu, 17 Dec 2026 11:19:52 +0000"
+    "url": "https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.17-3/BolachaStudio-2026.12.17-3.dmg",
+    "length": 5692678,
+    "signature": "zmBuZsNcFlbi+6iYofao6JePffJwfg+w1QrKnaKznATGCDJ5Q+s0EmCP3vr45xSws+Q0EqP9QiGRfIhN0cabBA==",
+    "notes": "<p>English:</p>\n<ul>\n<li>Undoing back to the point where the project was opened or saved no longer counts as a change, so closing doesn&#x27;t ask to save.</li>\n</ul>\n<p>Português:</p>\n<ul>\n<li>Desfazer até o ponto em que o projeto foi aberto ou salvo não conta mais como mudança, então fechar não pergunta se quer salvar.</li>\n</ul>",
+    "date": "Thu, 17 Dec 2026 19:20:59 +0000"
   }
 ]
