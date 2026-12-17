@@ -28,7 +28,7 @@ The app looks for a new version once a day. When it finds one, it shows what cha
 before installing; it updates itself and opens again. To check now: **Bolacha Studio → Check for
 Updates…**. Save your project before installing an update.
 
-## What's new in 3.0
+## What's new in 3.0 (version 2026.12.17)
 
 The window was rebuilt: it is now a native Mac app, in English or Portuguese, in the system's
 colours (light or dark and the accent colour chosen on the Mac). The engine that makes the disc is
@@ -154,7 +154,7 @@ the app.
 - **tsMuxeR**, by its contributors (Apache 2.0): puts the Blu-ray files together.
 - **cdrecord (cdrtools)**, by Joerg Schilling (CDDL 1.0): the second way to burn.
 - **libpng** (libpng licence) and **FreeType** (FreeType licence; portions of this software are copyright © The FreeType Project, www.freetype.org).
-- About 65 Rust libraries (**image**, **psd**, **rodio**, **serde**, **ab_glyph** and others; MIT, Apache 2.0, Zlib, ISC, BSD): the engine that makes the disc.
+- About 60 Rust libraries (**image**, **psd**, **rodio**, **serde**, **ab_glyph** and others; MIT, Apache 2.0, Zlib, BSD): the engine that makes the disc.
 - The **Ubuntu Light** font (Canonical, Ubuntu Font Licence): the text of menus and subtitles when no font is chosen.
 - **OndaKit**, the window's base (AGPL 3), and **Sparkle**, by the Sparkle Project (MIT): automatic updates.
 

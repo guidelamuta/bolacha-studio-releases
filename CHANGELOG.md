@@ -1,5 +1,22 @@
 # Bolacha Studio — histórico de versões / version history
 
+## 2026.12.17-2 — 2026-12-17
+
+- Se o app fechar de repente durante a geração de um disco, os codificadores que ele começou agora param junto, em vez de continuar rodando escondidos.
+- *If the app quits unexpectedly while a disc is being built, the encoders it started now stop too, instead of running on in the background.*
+- Preparar para o disco agora: as cópias de dois projetos com um arquivo de mesmo nome não se sobrescrevem mais, e uma cópia que termina depois de abrir outro projeto não cai nele.
+- *Prepare for Disc Now: copies from two projects with a file of the same name no longer overwrite each other, and a copy that finishes after another project was opened no longer lands in it.*
+- Esquecer a cópia preparada guarda a cópia até o projeto ser fechado, então o Desfazer ainda consegue usá-la; depois ela vai para o Lixo.
+- *Forget the Prepared Copy keeps the copy until the project is closed, so Undo can still use it; then it goes to the Trash.*
+- Sair durante uma geração ou gravação pergunta primeiro sobre o trabalho, depois sobre as mudanças não salvas.
+- *Quitting during a build or burn asks about the job first, then about unsaved changes.*
+- A página Gerar avisa quando há arquivos faltando (sem o vídeo, só os arquivos de autoria; sem um som, a faixa fica em silêncio), com um botão Localizar.
+- *The Build page warns when files are missing (without the video only the authoring files are made; without a sound file the track is silent), with a Locate button.*
+- Uma cópia do app ainda chamada Discwright ou Bolacha, aberta com duplo clique num projeto, se renomeia e abre esse projeto.
+- *A copy of the app still named Discwright or Bolacha, opened by double-clicking a project, renames itself and opens that project.*
+- Correções menores: edição de capítulos, salvamentos automáticos de projeto sem nome, textos de licenças e Créditos.
+- *Smaller fixes: chapter edits, auto-saves of an untitled project, licence notes and Credits wording.*
+
 ## 2026.12.17 — 2026-12-17
 
 - Bolacha Studio 3.0: janela nova, nativa do Mac, em português ou inglês, nas cores do sistema; o motor que faz o disco é o mesmo.

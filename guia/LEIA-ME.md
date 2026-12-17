@@ -29,7 +29,7 @@ O app procura uma versão nova uma vez por dia. Quando encontra, mostra o que mu
 pode instalar; ele se atualiza e abre de novo sozinho. Para procurar na hora: menu
 **Bolacha Studio → Verificar atualizações…**. Salve o projeto antes de instalar uma atualização.
 
-## Novidades da 3.0
+## Novidades da 3.0 (versão 2026.12.17)
 
 A janela foi refeita: agora é um app nativo do Mac, em português ou inglês, nas cores do sistema
 (claro ou escuro e a cor de destaque escolhida no Mac). O motor que faz o disco é o mesmo da 2.x.
@@ -158,7 +158,7 @@ dentro do app.
 - **tsMuxeR**, dos seus colaboradores (Apache 2.0): monta os arquivos do Blu-ray.
 - **cdrecord (cdrtools)**, de Joerg Schilling (CDDL 1.0): a segunda forma de gravar.
 - **libpng** (licença libpng) e **FreeType** (licença FreeType; partes deste software são copyright © The FreeType Project, www.freetype.org).
-- Cerca de 65 bibliotecas Rust (**image**, **psd**, **rodio**, **serde**, **ab_glyph** e outras; MIT, Apache 2.0, Zlib, ISC, BSD): o motor que faz o disco.
+- Cerca de 60 bibliotecas Rust (**image**, **psd**, **rodio**, **serde**, **ab_glyph** e outras; MIT, Apache 2.0, Zlib, BSD): o motor que faz o disco.
 - A fonte **Ubuntu Light** (Canonical, Ubuntu Font Licence): o texto de menus e legendas quando nenhuma fonte é escolhida.
 - **OndaKit**, a base da janela (AGPL 3), e **Sparkle**, do Sparkle Project (MIT): as atualizações automáticas.
 

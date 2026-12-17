@@ -4,29 +4,33 @@
     <title>Bolacha Studio</title>
     <language>en</language>
     <item>
-      <title>Bolacha Studio 2026.12.17</title>
-      <pubDate>Thu, 17 Dec 2026 09:22:06 +0000</pubDate>
-      <sparkle:version>2026.12.17</sparkle:version>
-      <sparkle:shortVersionString>2026.12.17</sparkle:shortVersionString>
+      <title>Bolacha Studio 2026.12.17-2</title>
+      <pubDate>Thu, 17 Dec 2026 11:19:52 +0000</pubDate>
+      <sparkle:version>2026.12.17.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.17-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>English:</p>
 <ul>
-<li>Bolacha Studio 3.0: a new native Mac window, in English or Portuguese, in the system&#x27;s colours; the engine that makes the disc is the same.</li>
-<li>Seven pages in the sidebar, one per step: Project, Timelines, Menus, Flow, Disc, Preview and Build; the sidebar card always shows disc space and Disc Check.</li>
-<li>2.x projects open in 3.0, layered-menu pictures and prepared copies included.</li>
-<li>The app&#x27;s files (menu templates, layered menus, auto-saves, prepared copies, the sample) now live in Documents/Bolacha Studio; the disc tools and settings stay where they were.</li>
-<li>Quitting while a disc is being built or burned asks first.</li>
+<li>If the app quits unexpectedly while a disc is being built, the encoders it started now stop too, instead of running on in the background.</li>
+<li>Prepare for Disc Now: copies from two projects with a file of the same name no longer overwrite each other, and a copy that finishes after another project was opened no longer lands in it.</li>
+<li>Forget the Prepared Copy keeps the copy until the project is closed, so Undo can still use it; then it goes to the Trash.</li>
+<li>Quitting during a build or burn asks about the job first, then about unsaved changes.</li>
+<li>The Build page warns when files are missing (without the video only the authoring files are made; without a sound file the track is silent), with a Locate button.</li>
+<li>A copy of the app still named Discwright or Bolacha, opened by double-clicking a project, renames itself and opens that project.</li>
+<li>Smaller fixes: chapter edits, auto-saves of an untitled project, licence notes and Credits wording.</li>
 </ul>
 <p>Português:</p>
 <ul>
-<li>Bolacha Studio 3.0: janela nova, nativa do Mac, em português ou inglês, nas cores do sistema; o motor que faz o disco é o mesmo.</li>
-<li>Sete páginas na barra lateral, uma por etapa: Projeto, Timelines, Menus, Fluxo, Disco, Preview e Gerar; o cartão da barra mostra o espaço no disco e o Disc Check o tempo todo.</li>
-<li>Os projetos da 2.x abrem na 3.0, com as imagens dos menus em camadas e as cópias preparadas.</li>
-<li>Os arquivos do app (modelos de menu, menus em camadas, salvamentos automáticos, cópias preparadas, o exemplo) ficam em Documentos/Bolacha Studio; as ferramentas de disco e os ajustes continuam onde estavam.</li>
-<li>Sair enquanto um disco está sendo gerado ou gravado pergunta antes.</li>
+<li>Se o app fechar de repente durante a geração de um disco, os codificadores que ele começou agora param junto, em vez de continuar rodando escondidos.</li>
+<li>Preparar para o disco agora: as cópias de dois projetos com um arquivo de mesmo nome não se sobrescrevem mais, e uma cópia que termina depois de abrir outro projeto não cai nele.</li>
+<li>Esquecer a cópia preparada guarda a cópia até o projeto ser fechado, então o Desfazer ainda consegue usá-la; depois ela vai para o Lixo.</li>
+<li>Sair durante uma geração ou gravação pergunta primeiro sobre o trabalho, depois sobre as mudanças não salvas.</li>
+<li>A página Gerar avisa quando há arquivos faltando (sem o vídeo, só os arquivos de autoria; sem um som, a faixa fica em silêncio), com um botão Localizar.</li>
+<li>Uma cópia do app ainda chamada Discwright ou Bolacha, aberta com duplo clique num projeto, se renomeia e abre esse projeto.</li>
+<li>Correções menores: edição de capítulos, salvamentos automáticos de projeto sem nome, textos de licenças e Créditos.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.17/BolachaStudio-2026.12.17.dmg" length="5691565" type="application/octet-stream"
-                 sparkle:edSignature="l8PMJJFnocMyTeDZtvfbgMZ03wkvrLWB81f//8b7gnM8VWFHuLXLWlm9rksB3CWRqpzkLItoYYzwuFPxP+DWDA=="/>
+      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.17-2/BolachaStudio-2026.12.17-2.dmg" length="5691115" type="application/octet-stream"
+                 sparkle:edSignature="TcaqijHsFq8giwU4dCdVI0hdsc35eum+7II3yynrSaB53g7qEX/1Zn7o4nle8A8FRjAihDETpfQLKH6xCQ7TAA=="/>
     </item>
   </channel>
 </rss>
