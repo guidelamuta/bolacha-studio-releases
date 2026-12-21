@@ -1,13 +1,13 @@
 [
   {
     "name": "Bolacha Studio",
-    "version": "2026.12.17.3",
-    "short": "2026.12.17-3",
+    "version": "2026.12.21",
+    "short": "2026.12.21",
     "minos": "14.0",
-    "url": "https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.17-3/BolachaStudio-2026.12.17-3.dmg",
-    "length": 5692678,
-    "signature": "zmBuZsNcFlbi+6iYofao6JePffJwfg+w1QrKnaKznATGCDJ5Q+s0EmCP3vr45xSws+Q0EqP9QiGRfIhN0cabBA==",
-    "notes": "<p>English:</p>\n<ul>\n<li>Undoing back to the point where the project was opened or saved no longer counts as a change, so closing doesn&#x27;t ask to save.</li>\n</ul>\n<p>Português:</p>\n<ul>\n<li>Desfazer até o ponto em que o projeto foi aberto ou salvo não conta mais como mudança, então fechar não pergunta se quer salvar.</li>\n</ul>",
-    "date": "Thu, 17 Dec 2026 19:20:59 +0000"
+    "url": "https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.21/BolachaStudio-2026.12.21.dmg",
+    "length": 5695502,
+    "signature": "T7Bn96HAvovlzX5zRq0AGzD9oV9vga3WhOadSuo/r9G+d1sVlOfq+onu/Wq83dn0wMFPBHwSG05jVk9aIW1jAA==",
+    "notes": "<p>English:</p>\n<ul>\n<li>No more crash when a row is removed while a time in it is still being typed (subtitle lines, extra clips, slides).</li>\n<li>A Prepared Copy that the saved project still uses is no longer sent to the Trash when the project is closed without saving.</li>\n<li>Quitting asks about unsaved changes before it stops a build or burn: Cancel keeps the burn going.</li>\n<li>Closing the window asks whether to save while the window is still open.</li>\n<li>A DVD with no region ticked plays in every region instead of none.</li>\n<li>A DVD&#x27;s video peak leaves room for its sound tracks, so discs with many tracks stay within what players read.</li>\n<li>Disc Check warns of a DVD with more than 99 titles and of 4:3 and 16:9 mixed in one DVD&#x27;s timelines or menus.</li>\n</ul>\n<p>Português:</p>\n<ul>\n<li>O app não fecha mais sozinho quando uma linha é apagada enquanto um tempo nela ainda está sendo digitado (falas, clipes extras, fotos).</li>\n<li>Uma cópia preparada que o projeto salvo ainda usa não vai mais para o Lixo quando o projeto é fechado sem salvar.</li>\n<li>Sair pergunta sobre as mudanças antes de parar uma geração ou gravação: Cancelar deixa a gravação seguir.</li>\n<li>Fechar a janela pergunta se quer salvar com a janela ainda aberta.</li>\n<li>Um DVD sem nenhuma região marcada toca em todas as regiões, e não em nenhuma.</li>\n<li>O pico de vídeo do DVD deixa espaço para as trilhas de som, e discos com muitas trilhas ficam dentro do que os aparelhos leem.</li>\n<li>Verificar avisa de um DVD com mais de 99 títulos e de 4:3 e 16:9 misturados nas timelines ou nos menus de um DVD.</li>\n</ul>",
+    "date": "Mon, 21 Dec 2026 21:08:42 +0000"
   }
 ]

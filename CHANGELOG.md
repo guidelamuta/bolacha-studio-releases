@@ -1,5 +1,22 @@
 # Bolacha Studio — histórico de versões / version history
 
+## 2026.12.21 — 2026-12-21
+
+- O app não fecha mais sozinho quando uma linha é apagada enquanto um tempo nela ainda está sendo digitado (falas, clipes extras, fotos).
+- *No more crash when a row is removed while a time in it is still being typed (subtitle lines, extra clips, slides).*
+- Uma cópia preparada que o projeto salvo ainda usa não vai mais para o Lixo quando o projeto é fechado sem salvar.
+- *A Prepared Copy that the saved project still uses is no longer sent to the Trash when the project is closed without saving.*
+- Sair pergunta sobre as mudanças antes de parar uma geração ou gravação: Cancelar deixa a gravação seguir.
+- *Quitting asks about unsaved changes before it stops a build or burn: Cancel keeps the burn going.*
+- Fechar a janela pergunta se quer salvar com a janela ainda aberta.
+- *Closing the window asks whether to save while the window is still open.*
+- Um DVD sem nenhuma região marcada toca em todas as regiões, e não em nenhuma.
+- *A DVD with no region ticked plays in every region instead of none.*
+- O pico de vídeo do DVD deixa espaço para as trilhas de som, e discos com muitas trilhas ficam dentro do que os aparelhos leem.
+- *A DVD's video peak leaves room for its sound tracks, so discs with many tracks stay within what players read.*
+- Verificar avisa de um DVD com mais de 99 títulos e de 4:3 e 16:9 misturados nas timelines ou nos menus de um DVD.
+- *Disc Check warns of a DVD with more than 99 titles and of 4:3 and 16:9 mixed in one DVD's timelines or menus.*
+
 ## 2026.12.17-3 — 2026-12-17
 
 - Desfazer até o ponto em que o projeto foi aberto ou salvo não conta mais como mudança, então fechar não pergunta se quer salvar.
