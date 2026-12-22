@@ -4,33 +4,21 @@
     <title>Bolacha Studio</title>
     <language>en</language>
     <item>
-      <title>Bolacha Studio 2026.12.21</title>
-      <pubDate>Mon, 21 Dec 2026 21:08:42 +0000</pubDate>
-      <sparkle:version>2026.12.21</sparkle:version>
-      <sparkle:shortVersionString>2026.12.21</sparkle:shortVersionString>
+      <title>Bolacha Studio 2026.12.21-2</title>
+      <pubDate>Tue, 22 Dec 2026 01:38:38 +0000</pubDate>
+      <sparkle:version>2026.12.21.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.21-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>English:</p>
 <ul>
-<li>No more crash when a row is removed while a time in it is still being typed (subtitle lines, extra clips, slides).</li>
-<li>A Prepared Copy that the saved project still uses is no longer sent to the Trash when the project is closed without saving.</li>
-<li>Quitting asks about unsaved changes before it stops a build or burn: Cancel keeps the burn going.</li>
-<li>Closing the window asks whether to save while the window is still open.</li>
-<li>A DVD with no region ticked plays in every region instead of none.</li>
-<li>A DVD&#x27;s video peak leaves room for its sound tracks, so discs with many tracks stay within what players read.</li>
-<li>Disc Check warns of a DVD with more than 99 titles and of 4:3 and 16:9 mixed in one DVD&#x27;s timelines or menus.</li>
+<li>A menu opens with its Highlighted First button on the DVD (from a button, at the end of a video and when the disc starts) and in the Preview, as it already did on Blu-ray.</li>
 </ul>
 <p>Português:</p>
 <ul>
-<li>O app não fecha mais sozinho quando uma linha é apagada enquanto um tempo nela ainda está sendo digitado (falas, clipes extras, fotos).</li>
-<li>Uma cópia preparada que o projeto salvo ainda usa não vai mais para o Lixo quando o projeto é fechado sem salvar.</li>
-<li>Sair pergunta sobre as mudanças antes de parar uma geração ou gravação: Cancelar deixa a gravação seguir.</li>
-<li>Fechar a janela pergunta se quer salvar com a janela ainda aberta.</li>
-<li>Um DVD sem nenhuma região marcada toca em todas as regiões, e não em nenhuma.</li>
-<li>O pico de vídeo do DVD deixa espaço para as trilhas de som, e discos com muitas trilhas ficam dentro do que os aparelhos leem.</li>
-<li>Verificar avisa de um DVD com mais de 99 títulos e de 4:3 e 16:9 misturados nas timelines ou nos menus de um DVD.</li>
+<li>O menu abre com o botão Destacado primeiro no DVD (a partir de um botão, no fim de um vídeo e quando o disco começa) e na Prévia, como já acontecia no Blu-ray.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.21/BolachaStudio-2026.12.21.dmg" length="5695502" type="application/octet-stream"
-                 sparkle:edSignature="T7Bn96HAvovlzX5zRq0AGzD9oV9vga3WhOadSuo/r9G+d1sVlOfq+onu/Wq83dn0wMFPBHwSG05jVk9aIW1jAA=="/>
+      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.21-2/BolachaStudio-2026.12.21-2.dmg" length="5695631" type="application/octet-stream"
+                 sparkle:edSignature="K0/mywXzEPHN+ZfG9hKyRbdxQ8v1w64Qotsw50PTv1MpIjgURERxnfVK+/kCQQh0h/LCYpBJz8t70awChFHyAg=="/>
     </item>
   </channel>
 </rss>

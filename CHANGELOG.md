@@ -1,5 +1,10 @@
 # Bolacha Studio — histórico de versões / version history
 
+## 2026.12.21-2 — 2026-12-21
+
+- O menu abre com o botão Destacado primeiro no DVD (a partir de um botão, no fim de um vídeo e quando o disco começa) e na Prévia, como já acontecia no Blu-ray.
+- *A menu opens with its Highlighted First button on the DVD (from a button, at the end of a video and when the disc starts) and in the Preview, as it already did on Blu-ray.*
+
 ## 2026.12.21 — 2026-12-21
 
 - O app não fecha mais sozinho quando uma linha é apagada enquanto um tempo nela ainda está sendo digitado (falas, clipes extras, fotos).
