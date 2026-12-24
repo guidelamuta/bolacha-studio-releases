@@ -1,5 +1,30 @@
 # Bolacha Studio — histórico de versões / version history
 
+## 2026.12.24-2 — 2026-12-24
+
+- Um nome ou número ainda sendo digitado entra no projeto ao salvar, conferir, gerar o disco ou escolher outro item, e sempre no item certo.
+- *A name or number still being typed goes into the project when you save, check, build or pick another item, and always into the right one.*
+- Trocar um arquivo por outro não usa mais a cópia preparada do antigo; uma cópia interrompida no meio nunca é usada.
+- *Replacing a file no longer uses the old one's prepared copy; a copy stopped halfway is never used.*
+- Som e imagem de arquivos que não começam no zero ficam juntos no disco.
+- *Sound and picture of files that don't start at zero stay together on the disc.*
+- Quando a imagem de um vídeo termina muito antes do som, ou um arquivo some durante a geração, o programa para e avisa, em vez de entregar um disco incompleto.
+- *When a video's picture ends long before its sound, or a file goes missing during the build, the program stops and says so instead of handing over an incomplete disc.*
+- A imagem do disco (.iso) é conferida depois de criada; se não ficar certa, a geração falha e diz por quê.
+- *The disc image (.iso) is checked after it is made; if it isn't right, the build fails and says why.*
+- Blu-ray: capítulos escolhidos no fim de uma lista e nos botões de menu levam ao lugar certo.
+- *Blu-ray: chapters chosen at the end of a playlist and on menu buttons lead to the right place.*
+- Encontrar arquivos movidos: entre dois de mesmo nome, vale o que está na pasta mais parecida; na dúvida, continua faltando.
+- *Finding moved files: of two with the same name, the one in the most similar folder is taken; when in doubt, it stays missing.*
+- Juntar o projeto numa pasta: nomes com acento e as imagens dos roteiros de legenda vão junto.
+- *Project in one folder: names with accents and the pictures of subtitle scripts go along.*
+- Legendas: apagar falas não fecha mais o programa, e vários arquivos de legenda podem entrar de uma vez.
+- *Subtitles: deleting lines no longer closes the program, and several subtitle files can be added at once.*
+- Gravação: parar uma gravação em andamento pede confirmação; "Apagar antes um disco regravável" não fica marcado para o próximo disco; com mais de um gravador, vale o escolhido.
+- *Burning: stopping a burn in progress asks first; "Erase a rewritable disc first" isn't kept for the next disc; with more than one burner, the chosen one is used.*
+- Prévia: som e legendas na ordem do disco, e voltar à página continua de onde estava.
+- *Preview: sound and subtitles in the disc's order, and coming back to the page goes on from where it was.*
+
 ## 2026.12.24 — 2026-12-24
 
 - Corrigido: o app podia fechar sozinho ao escolher um vídeo na página Projeto.
