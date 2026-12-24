@@ -1,13 +1,13 @@
 [
   {
     "name": "Bolacha Studio",
-    "version": "2026.12.21.2",
-    "short": "2026.12.21-2",
+    "version": "2026.12.24",
+    "short": "2026.12.24",
     "minos": "14.0",
-    "url": "https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.21-2/BolachaStudio-2026.12.21-2.dmg",
-    "length": 5695631,
-    "signature": "K0/mywXzEPHN+ZfG9hKyRbdxQ8v1w64Qotsw50PTv1MpIjgURERxnfVK+/kCQQh0h/LCYpBJz8t70awChFHyAg==",
-    "notes": "<p>English:</p>\n<ul>\n<li>A menu opens with its Highlighted First button on the DVD (from a button, at the end of a video and when the disc starts) and in the Preview, as it already did on Blu-ray.</li>\n</ul>\n<p>Português:</p>\n<ul>\n<li>O menu abre com o botão Destacado primeiro no DVD (a partir de um botão, no fim de um vídeo e quando o disco começa) e na Prévia, como já acontecia no Blu-ray.</li>\n</ul>",
-    "date": "Tue, 22 Dec 2026 01:38:38 +0000"
+    "url": "https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.24/BolachaStudio-2026.12.24.dmg",
+    "length": 5916277,
+    "signature": "8aJjYjfMSjP1wBPap4GKNPGQadPFWkPElKL2N/7/ZlWJuPIcEODXEV5cU6T+ywLmLYG6qFLMt3DtAde8EAIpDQ==",
+    "notes": "<p>English:</p>\n<ul>\n<li>Fixed: the app could close by itself when a video was picked on the Project page.</li>\n<li>5.1 sound goes on the disc in 5.1, and six mono sounds can be joined into one 5.1.</li>\n<li>A video with left and right on two mono tracks: Join into Stereo… puts both on the disc.</li>\n<li>HDR video is converted to the disc&#x27;s brightness and colours, and interlaced video keeps its smooth motion.</li>\n<li>24-frame film stored in 29.97 video is recognised, and a 23.976 Blu-ray gets the original frames back.</li>\n<li>Sound Levels, on the Disc page, says when a sound is much louder or quieter than the others.</li>\n<li>File › Gather the Project in a Folder… copies the project and everything it uses, to archive or take to another Mac.</li>\n<li>File › PDF Report… puts the disc on paper, for the client.</li>\n<li>Older subtitle files keep their accents, and projects with many menus are faster.</li>\n</ul>\n<p>Português:</p>\n<ul>\n<li>Corrigido: o app podia fechar sozinho ao escolher um vídeo na página Projeto.</li>\n<li>Som 5.1 vai para o disco em 5.1, e seis sons mono podem ser juntados num 5.1.</li>\n<li>Vídeo com esquerda e direita em duas trilhas mono: Juntar em estéreo… leva as duas para o disco.</li>\n<li>Vídeo HDR é convertido para o brilho e as cores do disco, e vídeo entrelaçado mantém o movimento suave.</li>\n<li>Filme de 24 quadros guardado em vídeo de 29,97 é reconhecido, e o Blu-ray de 23,976 recupera os quadros originais.</li>\n<li>Volume dos sons, na página Disco, avisa quando um som está bem mais alto ou mais baixo que os outros.</li>\n<li>Arquivo › Juntar o projeto numa pasta… copia o projeto e tudo o que ele usa, para arquivar ou levar a outro Mac.</li>\n<li>Arquivo › Relatório em PDF… põe o disco no papel, para o cliente.</li>\n<li>Legendas antigas mantêm os acentos, e projetos com muitos menus ficaram mais rápidos.</li>\n</ul>",
+    "date": "Thu, 24 Dec 2026 12:31:09 +0000"
   }
 ]

@@ -84,10 +84,39 @@ exemplo pronto para abrir no seu editor de imagens.
 
 - Cada timeline aceita várias trilhas de som e de legendas (`.srt`, roteiros de imagem ou `.sup`
   no Blu-ray), cada uma com o seu idioma, que vai gravado no disco.
+- Um som com mais de dois canais vai para o disco em 5.1 (AC-3, 448 kb/s no DVD e 640 no Blu-ray) e
+  aparece marcado como **5.1** na timeline; os outros vão em estéreo. Num DVD, se uma trilha é 5.1
+  numa timeline, a trilha de mesmo número é gravada em 5.1 em todas.
+- Se o 5.1 veio em seis sons mono (seis arquivos, ou seis trilhas dentro do vídeo), use **Juntar seis
+  sons em 5.1…**: o app reconhece os arquivos pelo nome (L, R, C, LFE, Ls, Rs), você confere a ordem e
+  escolhe a timeline em que ele entra no lugar do som do vídeo. O som juntado, sem perda, fica em
+  Documentos › Bolacha Studio › Joined Sound, e o projeto precisa dele. Os originais não mudam.
+- Se o som do vídeo veio em duas trilhas mono (esquerda e direita), **Juntar dois sons em estéreo…** faz
+  o mesmo com as duas; sem isso, só a primeira iria para o disco.
+- **Volume dos sons**, na página **Disco**, mede os sons do disco e diz quando um está bem mais alto ou
+  mais baixo que os outros (6 dB ou mais), ou em silêncio. É só um aviso: o disco leva os sons como estão.
+- Um DVD leva até 99 menus; o Disc Check avisa quando passa disso.
+- Vídeo **HDR** (HDR10, HLG, celulares) é convertido para o brilho e as cores comuns, que é o que o
+  disco leva. Dolby Vision sem uma imagem comum dentro (perfil 5) não pode ser convertido.
+- Vídeo **entrelaçado** (fitas, câmeras 50i/60i) mantém o movimento suave no DVD e no Blu-ray de 25 ou
+  29,97, quando a cadência é a mesma do disco; nos outros casos vira imagens inteiras. O app olha as
+  próprias imagens, e os detalhes do arquivo, em Projeto, dizem o que vai ser feito.
+- **Filme de 24 quadros guardado em vídeo de 29,97** (fitas e masters de TV antigos) é reconhecido na
+  importação, e no Blu-ray de 23,976 os quadros originais são recuperados.
+- Legendas `.srt` antigas, que não foram salvas em UTF-8 (Windows, Mac ou UTF-16), entram com os
+  acentos certos.
 - Botões podem trocar a trilha de som e a legenda, por exemplo num menu de configurações ou num
   botão "Com comentário".
 - **Estilo da legenda** define fonte, tamanho, cor, contorno, sombra e posição, igual no DVD e no
   Blu-ray.
+
+## Guardar e entregar
+
+- **Arquivo → Juntar o projeto numa pasta…** cria uma pasta com o projeto e cópias de tudo o que ele usa
+  (vídeos, sons, imagens, legendas, fontes, arquivos extras), para arquivar ou levar a outro Mac. Os
+  originais ficam onde estão, e a pasta abre de qualquer lugar.
+- **Arquivo → Relatório em PDF…** põe o disco no papel, para o cliente: formato, duração, capítulos, sons
+  e legendas de cada filme, as imagens dos menus e os problemas que o Disc Check acha.
 
 ## Gravar o disco
 

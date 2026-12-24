@@ -1,5 +1,26 @@
 # Bolacha Studio — histórico de versões / version history
 
+## 2026.12.24 — 2026-12-24
+
+- Corrigido: o app podia fechar sozinho ao escolher um vídeo na página Projeto.
+- *Fixed: the app could close by itself when a video was picked on the Project page.*
+- Som 5.1 vai para o disco em 5.1, e seis sons mono podem ser juntados num 5.1.
+- *5.1 sound goes on the disc in 5.1, and six mono sounds can be joined into one 5.1.*
+- Vídeo com esquerda e direita em duas trilhas mono: Juntar em estéreo… leva as duas para o disco.
+- *A video with left and right on two mono tracks: Join into Stereo… puts both on the disc.*
+- Vídeo HDR é convertido para o brilho e as cores do disco, e vídeo entrelaçado mantém o movimento suave.
+- *HDR video is converted to the disc's brightness and colours, and interlaced video keeps its smooth motion.*
+- Filme de 24 quadros guardado em vídeo de 29,97 é reconhecido, e o Blu-ray de 23,976 recupera os quadros originais.
+- *24-frame film stored in 29.97 video is recognised, and a 23.976 Blu-ray gets the original frames back.*
+- Volume dos sons, na página Disco, avisa quando um som está bem mais alto ou mais baixo que os outros.
+- *Sound Levels, on the Disc page, says when a sound is much louder or quieter than the others.*
+- Arquivo › Juntar o projeto numa pasta… copia o projeto e tudo o que ele usa, para arquivar ou levar a outro Mac.
+- *File › Gather the Project in a Folder… copies the project and everything it uses, to archive or take to another Mac.*
+- Arquivo › Relatório em PDF… põe o disco no papel, para o cliente.
+- *File › PDF Report… puts the disc on paper, for the client.*
+- Legendas antigas mantêm os acentos, e projetos com muitos menus ficaram mais rápidos.
+- *Older subtitle files keep their accents, and projects with many menus are faster.*
+
 ## 2026.12.21-2 — 2026-12-21
 
 - O menu abre com o botão Destacado primeiro no DVD (a partir de um botão, no fim de um vídeo e quando o disco começa) e na Prévia, como já acontecia no Blu-ray.

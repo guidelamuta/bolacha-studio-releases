@@ -81,10 +81,38 @@ example to open in your image editor.
 
 - Each timeline takes several sound and subtitle tracks (`.srt`, image scripts, or `.sup` on
   Blu-ray), each with its language, written onto the disc.
+- Sound with more than two channels goes on the disc in 5.1 (AC-3, 448 kb/s on DVD and 640 on
+  Blu-ray) and is marked **5.1** on the timeline; the rest is stereo. On a DVD, when a track is 5.1
+  in one timeline, the track with the same number is written in 5.1 in all of them.
+- When the 5.1 came as six mono sounds (six files, or six tracks inside the video), use **Join Six
+  Sounds into 5.1…**: the app knows the files by their names (L, R, C, LFE, Ls, Rs), you check the order
+  and choose the timeline where it takes the place of the video's sound. The joined sound, lossless, is
+  kept in Documents › Bolacha Studio › Joined Sound, and the project needs it. The originals don't change.
+- When the video's sound came as two mono tracks (left and right), **Join Two Sounds into Stereo…** does
+  the same with the two; without it, only the first would go on the disc.
+- **Sound Levels**, on the **Disc** page, measures the disc's sounds and says when one is much louder or
+  quieter than the others (6 dB or more), or silent. It only tells you: the disc carries the sounds as they are.
+- A DVD holds up to 99 menus; Disc Check says so when there are more.
+- **HDR** video (HDR10, HLG, phones) is converted to ordinary brightness and colours, which is what
+  the disc carries. Dolby Vision with no ordinary picture inside (profile 5) can't be converted.
+- **Interlaced** video (tapes, 50i/60i cameras) keeps its smooth motion on a DVD and on a 25 or 29.97
+  Blu-ray when its frame rate is the disc's; otherwise it is made into whole pictures. The app looks at
+  the pictures themselves, and the file's details, in Project, say what will be done.
+- **24-frame film stored in 29.97 video** (tapes and older TV masters) is recognised when it is imported,
+  and on a 23.976 Blu-ray the original frames are recovered.
+- Older `.srt` subtitles not saved as UTF-8 (Windows, Mac or UTF-16) keep their accents.
 - Buttons can switch the sound track and the subtitles, for a setup menu or a "With Commentary"
   button, say.
 - **Subtitle Style** sets the font, size, colour, outline, shadow and position, the same on DVD and
   Blu-ray.
+
+## Keeping and handing over
+
+- **File → Gather the Project in a Folder…** makes a folder with the project and copies of everything it
+  uses (videos, sounds, pictures, subtitles, fonts, extra files), to archive or take to another Mac. The
+  originals stay where they are, and the folder opens from anywhere.
+- **File → PDF Report…** puts the disc on paper, for the client: the format, each film's length, chapters,
+  sounds and subtitles, the menus' pictures and the problems Disc Check finds.
 
 ## Burning the disc
 
