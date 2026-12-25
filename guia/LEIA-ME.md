@@ -57,8 +57,9 @@ avança:
    mesmo nome.
 3. **Faça uma timeline** para cada vídeo e **marque os capítulos** na página **Timelines** (tecla `M`
    no cursor, ou um capítulo a cada tantos minutos).
-4. **Faça os menus** na página **Menus:** escolha um visual, use um modelo, ou importe um `.psd` em
-   camadas (**Novo → Menu em camadas (.psd)…**). **Fazer botões…** cria um botão para cada timeline,
+4. **Faça os menus** na página **Menus:** escolha um dos 20 visuais de cinema em
+   **Visual** (cada um traz a cena de fundo, as cores e a letra), use um modelo, ou importe um `.psd`
+   em camadas (**Novo → Menu em camadas (.psd)…**). **Fazer botões…** cria um botão para cada timeline,
    playlist ou capítulo.
 5. **Ligue os botões:** no painel do botão (**Leva a**), arrastando uma timeline da lista **Ligar
    arrastando** para o botão, ou puxando as ligações na página **Fluxo**.

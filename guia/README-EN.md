@@ -55,7 +55,8 @@ the same as in 2.x.
    share its name.
 3. **Make a timeline** for each video and **mark the chapters** on the **Timelines** page (the `M`
    key at the cursor, or one chapter every so many minutes).
-4. **Make the menus** on the **Menus** page: pick a look, use a template, or import a layered `.psd`
+4. **Make the menus** on the **Menus** page: pick one of the 20 cinematic looks under **Look**
+   (each brings its scene, colours and lettering), use a template, or import a layered `.psd`
    (**New → Layered Menu (.psd)…**). **Make Buttons…** makes a button for each timeline, playlist or
    chapter.
 5. **Link the buttons:** in the button's panel (**Goes to**), by dragging a timeline from the **Link

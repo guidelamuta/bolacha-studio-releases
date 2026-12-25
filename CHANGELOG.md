@@ -1,5 +1,18 @@
 # Bolacha Studio — histórico de versões / version history
 
+## 2026.12.24-3 — 2026-12-24
+
+- Menus: 20 visuais de cinema novos (Cinema, Cidade, Show, Floresta, Neve, Órbita, Casamento e outros), cada um com sua cena em tela cheia, cores e letra, escolhidos numa galeria. Eles substituem os visuais antigos.
+- *Menus: 20 new cinematic looks (Cinema, City, Concert, Forest, Snow, Orbit, Wedding and others), each with its own full-screen scene, colours and lettering, picked from a gallery. They replace the old looks.*
+- Menus: o fundo pode ficar desfocado e escuro, para os botões e as fotos se destacarem; os menus de cenas já vêm assim.
+- *Menus: the background can be blurred and darkened, so buttons and photos stand out; the scene menus come that way.*
+- Menus: os nomes dos botões podem ficar alinhados à esquerda, embaixo do título.
+- *Menus: button names can line up on the left, under the title.*
+- DVD 16:9: as letras e as fotos do menu não saem mais esticadas.
+- *DVD 16:9: menu letters and photos no longer come out stretched.*
+- Projeto de exemplo: agora é um Blu-ray com filme, música e legendas, feito no seu Mac na primeira vez que você abre.
+- *Sample project: now a Blu-ray with film, music and subtitles, made on your Mac the first time you open it.*
+
 ## 2026.12.24-2 — 2026-12-24
 
 - Um nome ou número ainda sendo digitado entra no projeto ao salvar, conferir, gerar o disco ou escolher outro item, e sempre no item certo.
