@@ -1,5 +1,10 @@
 # Bolacha Studio — histórico de versões / version history
 
+## 2026.12.25-2 — 2026-12-25
+
+- DVD: uma legenda longa não impede mais a criação do disco. Algumas frases compridas numa linha só passavam do que o DVD permite, e a geração falhava; agora elas são ajustadas para caber, sem diferença visível. O Blu-ray não tinha esse problema.
+- *DVD: a long subtitle line no longer stops the disc from being made. Some long sentences on one line held more than a DVD allows, and the build failed; they are now made to fit, with no visible difference. Blu-ray wasn't affected.*
+
 ## 2026.12.25 — 2026-12-25
 
 - Volume dos sons: "Igualar no disco" aumenta ou abaixa cada som por inteiro, sem distorcer. Os arquivos não mudam, e "Volume original" desfaz.

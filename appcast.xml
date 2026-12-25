@@ -4,33 +4,21 @@
     <title>Bolacha Studio</title>
     <language>en</language>
     <item>
-      <title>Bolacha Studio 2026.12.25</title>
-      <pubDate>Fri, 25 Dec 2026 10:52:54 +0000</pubDate>
-      <sparkle:version>2026.12.25</sparkle:version>
-      <sparkle:shortVersionString>2026.12.25</sparkle:shortVersionString>
+      <title>Bolacha Studio 2026.12.25-2</title>
+      <pubDate>Fri, 25 Dec 2026 19:14:58 +0000</pubDate>
+      <sparkle:version>2026.12.25.2</sparkle:version>
+      <sparkle:shortVersionString>2026.12.25-2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>English:</p>
 <ul>
-<li>Sound levels: &quot;Even Out on the Disc&quot; raises or lowers each sound as a whole, without distorting. Your files don&#x27;t change, and &quot;Original Volume&quot; undoes it.</li>
-<li>Chapters from a list: paste times and names (from an e-mail, a spreadsheet, the editor&#x27;s list) and see what was understood before creating them. Lists that start at 01:00:00:00 count from zero.</li>
-<li>Blu-ray: uncompressed film sound (PCM, 24-bit), stereo or 5.1, on the Disc page.</li>
-<li>Forced subtitles: a track that shows even with subtitles off, for lines in another language in a dubbed film.</li>
-<li>A notification when the disc is ready, burned or fails, and when the next blank disc is wanted.</li>
-<li>The disc image&#x27;s check code (SHA-256) on the Build page, in a file beside the image and in the PDF report.</li>
-<li>At 29.97, the times on screen now keep up with the clock.</li>
+<li>DVD: a long subtitle line no longer stops the disc from being made. Some long sentences on one line held more than a DVD allows, and the build failed; they are now made to fit, with no visible difference. Blu-ray wasn&#x27;t affected.</li>
 </ul>
 <p>Português:</p>
 <ul>
-<li>Volume dos sons: &quot;Igualar no disco&quot; aumenta ou abaixa cada som por inteiro, sem distorcer. Os arquivos não mudam, e &quot;Volume original&quot; desfaz.</li>
-<li>Capítulos de uma lista: cole tempos e nomes (de um e-mail, de uma planilha, da lista da montagem) e veja o que foi entendido antes de criar. Listas que começam em 01:00:00:00 contam a partir do zero.</li>
-<li>Blu-ray: som dos filmes sem compressão (PCM, 24 bits), em estéreo ou 5.1, na página Disco.</li>
-<li>Legenda forçada: uma legenda que aparece mesmo com as legendas desligadas, para falas em outro idioma num filme dublado.</li>
-<li>Uma notificação quando o disco fica pronto, é gravado ou dá erro, e quando é hora de pôr o próximo disco.</li>
-<li>O código de conferência da imagem do disco (SHA-256) na página Gerar, num arquivo ao lado da imagem e no relatório em PDF.</li>
-<li>Em 29,97, os tempos na tela agora acompanham o relógio.</li>
+<li>DVD: uma legenda longa não impede mais a criação do disco. Algumas frases compridas numa linha só passavam do que o DVD permite, e a geração falhava; agora elas são ajustadas para caber, sem diferença visível. O Blu-ray não tinha esse problema.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.25/BolachaStudio-2026.12.25.dmg" length="11088488" type="application/octet-stream"
-                 sparkle:edSignature="QfOY/ChjeMN4rKmYkjxMtCrcj63ioaDy6u53v75FeJt74k8wAd6eVaOK8x6N2VCnc68X0hU0Cf+F2wH8k6vKDw=="/>
+      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.25-2/BolachaStudio-2026.12.25-2.dmg" length="11092411" type="application/octet-stream"
+                 sparkle:edSignature="q2hyZKtzZLkFlwAy+4iACk1Wg2E1EW4/qGtpR5PON2nHDR3s7FkAUM5B4zf6jadPnUhjIw+4DH1BPN52JqQxAg=="/>
     </item>
   </channel>
 </rss>
