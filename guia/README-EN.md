@@ -54,7 +54,7 @@ the same as in 2.x.
    window). **Import Folder…** turns each video into a timeline, with the subtitles and sound that
    share its name.
 3. **Make a timeline** for each video and **mark the chapters** on the **Timelines** page (the `M`
-   key at the cursor, or one chapter every so many minutes).
+   key at the cursor, one chapter every so many minutes, or **List…** to paste a list of times and names).
 4. **Make the menus** on the **Menus** page: pick one of the 20 cinematic looks under **Look**
    (each brings its scene, colours and lettering), use a template, or import a layered `.psd`
    (**New → Layered Menu (.psd)…**). **Make Buttons…** makes a button for each timeline, playlist or
@@ -92,7 +92,15 @@ example to open in your image editor.
 - When the video's sound came as two mono tracks (left and right), **Join Two Sounds into Stereo…** does
   the same with the two; without it, only the first would go on the disc.
 - **Sound Levels**, on the **Disc** page, measures the disc's sounds and says when one is much louder or
-  quieter than the others (6 dB or more), or silent. It only tells you: the disc carries the sounds as they are.
+  quieter than the others (6 dB or more), or silent. **Even Out on the
+  Disc** raises or lowers each one as a whole, without distorting, only in the copy that goes on the disc:
+  the files don't change, and **Original Volume** undoes it.
+- **Uncompressed sound on Blu-ray:** in **Disc → Film sound**, **Uncompressed** writes the sound as PCM
+  (48 kHz, 24-bit), the same as the original. It takes more room: each hour is about 1 GB in stereo and
+  3 GB in 5.1. Each film carries up to three 5.1 tracks this way; any past that, and the menus, are AC-3.
+- **Forced subtitles:** tick **Forced** on one of a timeline's subtitle tracks and it shows even with
+  subtitles off, like the foreign lines of a dubbed film. One per timeline. When there is a full subtitle
+  track too, it needs those lines as well, because a player shows one track at a time.
 - A DVD holds up to 99 menus; Disc Check says so when there are more.
 - **HDR** video (HDR10, HLG, phones) is converted to ordinary brightness and colours, which is what
   the disc carries. Dolby Vision with no ordinary picture inside (profile 5) can't be converted.
@@ -113,7 +121,11 @@ example to open in your image editor.
   uses (videos, sounds, pictures, subtitles, fonts, extra files), to archive or take to another Mac. The
   originals stay where they are, and the folder opens from anywhere.
 - **File → PDF Report…** puts the disc on paper, for the client: the format, each film's length, chapters,
-  sounds and subtitles, the menus' pictures and the problems Disc Check finds.
+  sounds and subtitles, the menus' pictures and the problems Disc Check finds. Once this project's image is
+  built, it carries the image's check code too.
+- **The image's check code (SHA-256)** shows on the **Build** page when the `.iso` is ready, and in a
+  `.sha256` file beside it. Whoever receives the image works out the code of the file that arrived; if it
+  is the same, it arrived whole. In Terminal, inside the folder: `shasum -a 256 -c NAME.iso.sha256`.
 
 ## Burning the disc
 

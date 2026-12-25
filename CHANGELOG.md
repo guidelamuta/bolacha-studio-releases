@@ -1,5 +1,22 @@
 # Bolacha Studio — histórico de versões / version history
 
+## 2026.12.25 — 2026-12-25
+
+- Volume dos sons: "Igualar no disco" aumenta ou abaixa cada som por inteiro, sem distorcer. Os arquivos não mudam, e "Volume original" desfaz.
+- *Sound levels: "Even Out on the Disc" raises or lowers each sound as a whole, without distorting. Your files don't change, and "Original Volume" undoes it.*
+- Capítulos de uma lista: cole tempos e nomes (de um e-mail, de uma planilha, da lista da montagem) e veja o que foi entendido antes de criar. Listas que começam em 01:00:00:00 contam a partir do zero.
+- *Chapters from a list: paste times and names (from an e-mail, a spreadsheet, the editor's list) and see what was understood before creating them. Lists that start at 01:00:00:00 count from zero.*
+- Blu-ray: som dos filmes sem compressão (PCM, 24 bits), em estéreo ou 5.1, na página Disco.
+- *Blu-ray: uncompressed film sound (PCM, 24-bit), stereo or 5.1, on the Disc page.*
+- Legenda forçada: uma legenda que aparece mesmo com as legendas desligadas, para falas em outro idioma num filme dublado.
+- *Forced subtitles: a track that shows even with subtitles off, for lines in another language in a dubbed film.*
+- Uma notificação quando o disco fica pronto, é gravado ou dá erro, e quando é hora de pôr o próximo disco.
+- *A notification when the disc is ready, burned or fails, and when the next blank disc is wanted.*
+- O código de conferência da imagem do disco (SHA-256) na página Gerar, num arquivo ao lado da imagem e no relatório em PDF.
+- *The disc image's check code (SHA-256) on the Build page, in a file beside the image and in the PDF report.*
+- Em 29,97, os tempos na tela agora acompanham o relógio.
+- *At 29.97, the times on screen now keep up with the clock.*
+
 ## 2026.12.24-3 — 2026-12-24
 
 - Menus: 20 visuais de cinema novos (Cinema, Cidade, Show, Floresta, Neve, Órbita, Casamento e outros), cada um com sua cena em tela cheia, cores e letra, escolhidos numa galeria. Eles substituem os visuais antigos.

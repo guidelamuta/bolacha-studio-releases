@@ -56,7 +56,7 @@ avança:
    **Importar pasta…** transforma cada vídeo numa timeline, já com as legendas e o som que tiverem o
    mesmo nome.
 3. **Faça uma timeline** para cada vídeo e **marque os capítulos** na página **Timelines** (tecla `M`
-   no cursor, ou um capítulo a cada tantos minutos).
+   no cursor, um capítulo a cada tantos minutos, ou **Lista…** para colar uma lista de tempos e nomes).
 4. **Faça os menus** na página **Menus:** escolha um dos 20 visuais de cinema em
    **Visual** (cada um traz a cena de fundo, as cores e a letra), use um modelo, ou importe um `.psd`
    em camadas (**Novo → Menu em camadas (.psd)…**). **Fazer botões…** cria um botão para cada timeline,
@@ -95,7 +95,15 @@ exemplo pronto para abrir no seu editor de imagens.
 - Se o som do vídeo veio em duas trilhas mono (esquerda e direita), **Juntar dois sons em estéreo…** faz
   o mesmo com as duas; sem isso, só a primeira iria para o disco.
 - **Volume dos sons**, na página **Disco**, mede os sons do disco e diz quando um está bem mais alto ou
-  mais baixo que os outros (6 dB ou mais), ou em silêncio. É só um aviso: o disco leva os sons como estão.
+  mais baixo que os outros (6 dB ou mais), ou em silêncio. **Igualar no disco** aumenta ou abaixa cada um
+  por inteiro, sem distorcer, só na cópia que vai para o disco: os arquivos não mudam, e **Volume
+  original** desfaz.
+- **Som sem compressão no Blu-ray:** em **Disco → Som dos filmes**, **Sem compressão** grava o som em PCM
+  (48 kHz, 24 bits), igual ao original. Ocupa mais: cada hora leva cerca de 1 GB em estéreo e 3 GB em 5.1.
+  Cada filme leva assim até três trilhas 5.1; as que passarem disso, e os menus, vão em AC-3.
+- **Legenda forçada:** marque **Forçada** numa legenda da timeline para ela aparecer mesmo com as legendas
+  desligadas, como as falas em outro idioma de um filme dublado. É uma por timeline. Se houver também uma
+  legenda completa, ela precisa trazer essas falas, porque o aparelho mostra uma legenda de cada vez.
 - Um DVD leva até 99 menus; o Disc Check avisa quando passa disso.
 - Vídeo **HDR** (HDR10, HLG, celulares) é convertido para o brilho e as cores comuns, que é o que o
   disco leva. Dolby Vision sem uma imagem comum dentro (perfil 5) não pode ser convertido.
@@ -117,7 +125,11 @@ exemplo pronto para abrir no seu editor de imagens.
   (vídeos, sons, imagens, legendas, fontes, arquivos extras), para arquivar ou levar a outro Mac. Os
   originais ficam onde estão, e a pasta abre de qualquer lugar.
 - **Arquivo → Relatório em PDF…** põe o disco no papel, para o cliente: formato, duração, capítulos, sons
-  e legendas de cada filme, as imagens dos menus e os problemas que o Disc Check acha.
+  e legendas de cada filme, as imagens dos menus e os problemas que o Disc Check acha. Se a imagem deste
+  projeto já foi gerada, traz também o código de conferência dela.
+- **Código de conferência da imagem (SHA-256):** aparece na página **Gerar** quando a `.iso` fica pronta e
+  num arquivo `.sha256` ao lado dela. Quem recebe a imagem calcula o código do arquivo que chegou; se for
+  igual, ela chegou inteira. No Terminal, dentro da pasta: `shasum -a 256 -c NOME.iso.sha256`.
 
 ## Gravar o disco
 
@@ -127,7 +139,8 @@ pronta. Ao gerar de novo, só é codificado o que mudou: um filme ou menu igual 
 aproveitado como está (para codificar tudo do zero, apague a pasta do disco, que fica em
 Filmes/Bolacha Studio se você não escolher outra). Para gravar, a mesma página grava este projeto,
 uma imagem ou uma pasta de disco, mostra o gravador e o disco, faz gravação de teste e confere o
-disco gravado, arquivo por arquivo.
+disco gravado, arquivo por arquivo. Se você estiver em outro app quando terminar ou der erro, o Mac
+avisa com uma notificação (dá para desligar nos Ajustes).
 
 - **Mais de um gravador ligado:** escolha qual usar em **Gravador**.
 - **Gravar com:** pelo macOS (o normal, que relê o disco no fim) ou pelo **cdrecord**, que
