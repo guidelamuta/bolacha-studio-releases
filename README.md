@@ -18,9 +18,9 @@
 
 ## Baixar e instalar
 
-- **Baixar:** [versão 2026.12.25-3 (.dmg)](https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.25-3/BolachaStudio-2026.12.25-3.dmg) · [página da versão](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2026.12.25-3)
+- **Baixar:** [versão 2026.12.26 (.dmg)](https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.26/BolachaStudio-2026.12.26.dmg) · [página da versão](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2026.12.26)
 - **Requisitos:** Mac com chip Apple · macOS 14 (Sonoma) ou mais novo · gravador de DVD ou Blu-ray para gravar discos
-- **Primeira abertura:** o app não é verificado pela Apple: no macOS 15 ou mais novo, tente abrir e depois vá em *Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim*; no macOS 14, botão direito → *Abrir*. Ou no Terminal: `xattr -dr com.apple.quarantine "/Applications/Bolacha Studio.app"`. [Passo a passo](#instalar)
+- **Primeira abertura:** o app não é verificado pela Apple: no macOS 15 ou mais novo, tente abrir e depois vá em *Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim* (o macOS pode pedir isso primeiro para o `.dmg` e depois para o app); no macOS 14, botão direito → *Abrir*. Ou no Terminal: `xattr -dr com.apple.quarantine "/Applications/Bolacha Studio.app"`. [Passo a passo](#instalar)
 - **Atualizações:** automáticas, ou pelo menu Bolacha Studio → *Verificar atualizações…*
 - **Apoie:** gostou do app? [Um café pelo Buy Me a Coffee](https://buymeacoffee.com/guidelamuta) — opcional, o app continua gratuito
 
@@ -32,16 +32,17 @@ O `.dmg` traz o app, o atalho para Applications, o guia em português (`LEIA-ME.
 1. Baixe o `.dmg` acima (ou em [Releases](https://github.com/guidelamuta/bolacha-studio-releases/releases/latest)), abra e
    arraste o **Bolacha Studio** para **Applications**.
 2. **Primeira abertura (app não verificado pela Apple).** O app não tem a assinatura paga da Apple, então na
-   primeira vez o macOS bloqueia com um aviso de que não pode verificar o desenvolvedor. Para liberar:
+   primeira vez o macOS bloqueia com um aviso de que não pode verificar o desenvolvedor. Ele pode bloquear primeiro o
+   próprio `.dmg` e depois o app: libere cada um do mesmo jeito, e nunca clique em *Mover para o Lixo*. Para liberar:
    - **macOS 15 (Sequoia) ou mais novo:** tente abrir o app uma vez e feche o aviso. Vá em
      **Ajustes do Sistema → Privacidade e Segurança**, role até o fim e clique em **Abrir Mesmo Assim** ao lado
-     do nome do app. Confirme com **Abrir** (e a senha do Mac, se pedir).
+     do nome do app. Confirme com **Abrir Mesmo Assim** e digite a senha do Mac.
    - **macOS 14 (Sonoma):** clique com o **botão direito** no app em Applications → **Abrir** → **Abrir**.
    - **Ou, de uma vez, pelo Terminal:**
      ```
      xattr -dr com.apple.quarantine "/Applications/Bolacha Studio.app"
      ```
-   Isso só é preciso uma vez. Depois o app abre normal, e as atualizações chegam sem esse aviso.
+   Isso só é preciso na primeira vez. Depois o app abre normal, e as atualizações chegam sem esse aviso.
 3. Na primeira abertura, o app baixa as ferramentas livres de disco que usa (cerca de 24 MB, uma vez só).
 
 (Chamava-se Discwright até a 1.1 e Bolacha na 1.2; ao abrir, ele se renomeia sozinho na pasta Applications.)
@@ -68,7 +69,7 @@ o tipo de disco e o que aconteceu.
 Bolacha Studio © 2026 Guilherme Delamuta é software livre sob a [Licença Pública Geral Affero GNU (AGPL), versão 3](LICENSE):
 você pode usar, copiar, modificar e compartilhar, e quem compartilhar uma versão modificada, ou oferecê-la a
 outras pessoas pela rede, precisa compartilhar o código-fonte sob a mesma licença. Não há garantia. O código-fonte
-de cada versão fica ao lado do `.dmg`, na [página da versão](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2026.12.25-3) (`BolachaStudio-<versão>-source.zip`).
+de cada versão fica ao lado do `.dmg`, na [página da versão](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2026.12.26) (`BolachaStudio-<versão>-source.zip`).
 
 O Bolacha Studio usa programas livres para codificar o vídeo e escrever os discos, todos compilados a partir do
 código-fonte oficial e baixados pelo app da Release [`tools`](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/tools),

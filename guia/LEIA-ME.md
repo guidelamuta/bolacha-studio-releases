@@ -11,10 +11,14 @@ pasta do disco (VIDEO_TS ou BDMV), uma imagem `.iso` ou grava direto no disco.
 
 ## Instalar
 
-1. Abra o `.dmg` e arraste o **Bolacha Studio** para a pasta **Applications**. Se já houver uma
+1. Abra o `.dmg`. Se o macOS disser que ele não foi aberto, clique em **OK** (não em *Mover para o
+   Lixo*), vá em **Ajustes do Sistema → Privacidade e Segurança**, clique em **Abrir Mesmo Assim** e
+   digite a senha do Mac.
+2. Arraste o **Bolacha Studio** para a pasta **Applications**. Se já houver uma
    versão lá, escolha **Substituir**.
-2. Abra o app. Na primeira vez o macOS bloqueia, porque o app não tem assinatura paga da Apple:
-   vá em **Ajustes do Sistema → Privacidade e Segurança** e clique em **Abrir Mesmo Assim**.
+3. Abra o app. Na primeira vez o macOS bloqueia, porque o app não tem assinatura paga da Apple:
+   libere do mesmo jeito, em **Ajustes do Sistema → Privacidade e Segurança → Abrir Mesmo Assim**
+   (mesmo que já tenha liberado o `.dmg`).
    No macOS 14 ou anterior, basta clicar com o botão direito no app → **Abrir** → **Abrir**.
    Depois disso ele abre normal.
 

@@ -1,5 +1,14 @@
 # Bolacha Studio — histórico de versões / version history
 
+## 2026.12.26 — 2026-12-26
+
+- O registro da geração sai todo no idioma do app: a linha do código de conferência da imagem e os avisos de arquivos que faltam saíam em parte em inglês.
+- *The build log comes out wholly in the language of the app: the line about the image's check code and the messages about missing files were partly in English.*
+- Nomes com apóstrofo aparecem inteiros no registro da geração.
+- *Names with an apostrophe show whole in the build log.*
+- Guias: na primeira vez, o macOS pode bloquear o .dmg além do app; os dois são liberados do mesmo jeito.
+- *Guides: macOS may block the .dmg as well as the app the first time; both are allowed the same way.*
+
 ## 2026.12.25-3 — 2026-12-25
 
 - Menus em camadas (.psd): importar um não troca mais as imagens do menu de outro projeto, e atualizar mantém o som, a legenda e as setas de cada botão.

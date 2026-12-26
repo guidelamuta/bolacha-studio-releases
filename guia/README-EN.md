@@ -11,10 +11,13 @@ disc folder (VIDEO_TS or BDMV), an `.iso` image, or burns the disc directly.
 
 ## Install
 
-1. Open the `.dmg` and drag **Bolacha Studio** into the **Applications** folder. If a version is
+1. Open the `.dmg`. If macOS says it was not opened, click **OK** or **Done** (not *Move to Trash*), go to
+   **System Settings → Privacy & Security**, click **Open Anyway** and type the Mac's password.
+2. Drag **Bolacha Studio** into the **Applications** folder. If a version is
    already there, choose **Replace**.
-2. Open the app. The first time, macOS blocks it because the app has no paid Apple signature: go
-   to **System Settings → Privacy & Security** and click **Open Anyway**. On macOS 14 or earlier,
+3. Open the app. The first time, macOS blocks it because the app has no paid Apple signature: allow
+   it the same way, in **System Settings → Privacy & Security → Open Anyway** (even if you already
+   allowed the `.dmg`). On macOS 14 or earlier,
    just right-click the app → **Open** → **Open**. After that it opens normally.
 
    Or, once and for all, in Terminal:

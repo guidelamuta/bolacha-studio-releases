@@ -4,39 +4,25 @@
     <title>Bolacha Studio</title>
     <language>en</language>
     <item>
-      <title>Bolacha Studio 2026.12.25-3</title>
-      <pubDate>Sat, 26 Dec 2026 00:10:47 +0000</pubDate>
-      <sparkle:version>2026.12.25.3</sparkle:version>
-      <sparkle:shortVersionString>2026.12.25-3</sparkle:shortVersionString>
+      <title>Bolacha Studio 2026.12.26</title>
+      <pubDate>Sat, 26 Dec 2026 13:51:22 +0000</pubDate>
+      <sparkle:version>2026.12.26</sparkle:version>
+      <sparkle:shortVersionString>2026.12.26</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>English:</p>
 <ul>
-<li>Layered menus (.psd): importing one no longer replaces the menu pictures of another project, and updating it keeps each button&#x27;s sound, subtitle and arrows.</li>
-<li>Chapters added, moved or deleted: buttons, scene lists and chapter pictures stay on their scenes. Chapters you named keep their names.</li>
-<li>Blu-ray: a full disc now leaves room for its packing (it could come out about 2% too big to burn), and prepared copies count their sound too.</li>
-<li>A file missing from a timeline of several clips now stops the build instead of leaving a hole in the film.</li>
-<li>DVD: a film-rate file used without transcoding builds again, and a button drawn past the menu&#x27;s edge no longer makes the build fail.</li>
-<li>Prepare for Disc Now no longer hangs on a damaged recording; a copy made at a higher bitrate than the timeline&#x27;s is no longer used.</li>
-<li>Subtitles: files with spaces on their blank lines are read right, picture subtitle times no longer drift, and a line that starts after its end is no longer lost.</li>
-<li>Menus: what is typed for one button no longer goes to another. Items pasted into another project don&#x27;t bring links to things that aren&#x27;t there.</li>
-<li>A slideshow plays on the monitor again, sound no longer starts after leaving the Preview, and quitting always asks about unsaved changes.</li>
-<li>The image&#x27;s check code is no longer shown for a project that has changed.</li>
+<li>The build log comes out wholly in the language of the app: the line about the image&#x27;s check code and the messages about missing files were partly in English.</li>
+<li>Names with an apostrophe show whole in the build log.</li>
+<li>Guides: macOS may block the .dmg as well as the app the first time; both are allowed the same way.</li>
 </ul>
 <p>Português:</p>
 <ul>
-<li>Menus em camadas (.psd): importar um não troca mais as imagens do menu de outro projeto, e atualizar mantém o som, a legenda e as setas de cada botão.</li>
-<li>Capítulos acrescentados, movidos ou apagados: botões, listas de cenas e imagens de capítulo continuam nas cenas certas. Capítulos com nome seu ficam com o nome.</li>
-<li>Blu-ray: um disco cheio agora guarda espaço para o empacotamento (podia sair cerca de 2% maior que o disco), e as cópias preparadas contam também o som.</li>
-<li>Um arquivo que falta numa linha do tempo de vários clipes agora para a geração, em vez de deixar um buraco no filme.</li>
-<li>DVD: um arquivo na cadência de cinema usado sem transcodificar volta a gerar o disco, e um botão desenhado além da borda do menu não faz mais a geração falhar.</li>
-<li>Preparar para o disco não trava mais com uma gravação danificada; uma cópia com taxa maior que a da linha do tempo não é mais usada.</li>
-<li>Legendas: arquivos com espaços nas linhas em branco são lidos certo, os tempos das legendas em imagem não atrasam mais, e uma fala que começa depois do fim não se perde.</li>
-<li>Menus: o que é digitado num botão não vai mais para outro. Itens colados em outro projeto não levam ligações para o que não existe lá.</li>
-<li>A apresentação de fotos volta a andar no monitor, o som não começa mais depois de sair da Prévia, e fechar o programa sempre pergunta sobre alterações não salvas.</li>
-<li>O código da imagem não aparece mais para um projeto que já mudou.</li>
+<li>O registro da geração sai todo no idioma do app: a linha do código de conferência da imagem e os avisos de arquivos que faltam saíam em parte em inglês.</li>
+<li>Nomes com apóstrofo aparecem inteiros no registro da geração.</li>
+<li>Guias: na primeira vez, o macOS pode bloquear o .dmg além do app; os dois são liberados do mesmo jeito.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.25-3/BolachaStudio-2026.12.25-3.dmg" length="14700233" type="application/octet-stream"
-                 sparkle:edSignature="0ZkPWNcYyQBBJqObgjQ/M3eoSLv3Dh7imD3Cgax5CSyHQgPClQWyn2CwEc4icvY7ec/IKfjBdL5LZbtZoskiAg=="/>
+      <enclosure url="https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.26/BolachaStudio-2026.12.26.dmg" length="14700362" type="application/octet-stream"
+                 sparkle:edSignature="csTdGBZX6WZpw1xVyLHpSZrw1s/au+V9aexzkIBd/4uB5Tn0EfNrTTY0ahuDt0AN3RIe5DEe8yQHLR7Yhc/YCQ=="/>
     </item>
   </channel>
 </rss>

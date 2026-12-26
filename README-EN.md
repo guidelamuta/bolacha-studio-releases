@@ -18,9 +18,9 @@
 
 ## Download and install
 
-- **Download:** [version 2026.12.25-3 (.dmg)](https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.25-3/BolachaStudio-2026.12.25-3.dmg) · [release page](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2026.12.25-3)
+- **Download:** [version 2026.12.26 (.dmg)](https://github.com/guidelamuta/bolacha-studio-releases/releases/download/v2026.12.26/BolachaStudio-2026.12.26.dmg) · [release page](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2026.12.26)
 - **Requirements:** Apple silicon Mac · macOS 14 (Sonoma) or later · a DVD or Blu-ray burner to burn discs
-- **First launch:** the app is not verified by Apple: on macOS 15 or later, try to open it and then go to *System Settings → Privacy & Security → Open Anyway*; on macOS 14, right-click → *Open*. Or in Terminal: `xattr -dr com.apple.quarantine "/Applications/Bolacha Studio.app"`. [Step by step](#install)
+- **First launch:** the app is not verified by Apple: on macOS 15 or later, try to open it and then go to *System Settings → Privacy & Security → Open Anyway* (macOS may ask this for the `.dmg` first, and then for the app); on macOS 14, right-click → *Open*. Or in Terminal: `xattr -dr com.apple.quarantine "/Applications/Bolacha Studio.app"`. [Step by step](#install)
 - **Updates:** automatic, or from the Bolacha Studio menu → *Check for Updates…*
 - **Support:** like the app? [A coffee via Buy Me a Coffee](https://buymeacoffee.com/guidelamuta) — optional, the app stays free
 
@@ -32,16 +32,17 @@ The `.dmg` contains the app, the Applications shortcut, the Portuguese (`LEIA-ME
 1. Download the `.dmg` above (or from [Releases](https://github.com/guidelamuta/bolacha-studio-releases/releases/latest)), open
    it and drag **Bolacha Studio** into **Applications**.
 2. **First launch (app not verified by Apple).** The app has no paid Apple signature, so the first time macOS
-   blocks it, saying it cannot verify the developer. To allow it:
+   blocks it, saying it cannot verify the developer. macOS may block the `.dmg` itself first, and then the app: allow
+   each one the same way, and never click *Move to Trash*. To allow it:
    - **macOS 15 (Sequoia) or later:** try to open the app once and close the warning. Go to **System Settings →
      Privacy & Security**, scroll to the bottom and click **Open Anyway** next to the app's name. Confirm with
-     **Open** (and your Mac password, if asked).
+     **Open Anyway** and type your Mac password.
    - **macOS 14 (Sonoma):** right-click the app in Applications → **Open** → **Open**.
    - **Or, once and for all, in Terminal:**
      ```
      xattr -dr com.apple.quarantine "/Applications/Bolacha Studio.app"
      ```
-   This is only needed once. After that the app opens normally and updates arrive without the warning.
+   This is only needed the first time. After that the app opens normally and updates arrive without the warning.
 3. On first launch the app downloads the free disc tools it uses (about 24 MB, only once).
 
 (Called Discwright up to 1.1 and Bolacha in 1.2; when opened, it renames itself in the Applications folder.)
@@ -68,7 +69,7 @@ the disc type and what happened.
 Bolacha Studio © 2026 Guilherme Delamuta is free software under the [GNU Affero General Public License, version 3](LICENSE):
 you may use, copy, change and share it, and whoever shares a changed version, or offers it to others over a
 network, must share its source code under the same licence. It comes with no warranty. The source code of each
-version sits beside the `.dmg`, on its [release page](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2026.12.25-3) (`BolachaStudio-<version>-source.zip`).
+version sits beside the `.dmg`, on its [release page](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/v2026.12.26) (`BolachaStudio-<version>-source.zip`).
 
 Bolacha Studio runs free programs to encode video and write discs, all built from their official source and
 downloaded by the app from the [`tools`](https://github.com/guidelamuta/bolacha-studio-releases/releases/tag/tools)
