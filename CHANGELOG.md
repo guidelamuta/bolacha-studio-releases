@@ -1,5 +1,28 @@
 # Bolacha Studio — histórico de versões / version history
 
+## 2026.12.25-3 — 2026-12-25
+
+- Menus em camadas (.psd): importar um não troca mais as imagens do menu de outro projeto, e atualizar mantém o som, a legenda e as setas de cada botão.
+- *Layered menus (.psd): importing one no longer replaces the menu pictures of another project, and updating it keeps each button's sound, subtitle and arrows.*
+- Capítulos acrescentados, movidos ou apagados: botões, listas de cenas e imagens de capítulo continuam nas cenas certas. Capítulos com nome seu ficam com o nome.
+- *Chapters added, moved or deleted: buttons, scene lists and chapter pictures stay on their scenes. Chapters you named keep their names.*
+- Blu-ray: um disco cheio agora guarda espaço para o empacotamento (podia sair cerca de 2% maior que o disco), e as cópias preparadas contam também o som.
+- *Blu-ray: a full disc now leaves room for its packing (it could come out about 2% too big to burn), and prepared copies count their sound too.*
+- Um arquivo que falta numa linha do tempo de vários clipes agora para a geração, em vez de deixar um buraco no filme.
+- *A file missing from a timeline of several clips now stops the build instead of leaving a hole in the film.*
+- DVD: um arquivo na cadência de cinema usado sem transcodificar volta a gerar o disco, e um botão desenhado além da borda do menu não faz mais a geração falhar.
+- *DVD: a film-rate file used without transcoding builds again, and a button drawn past the menu's edge no longer makes the build fail.*
+- Preparar para o disco não trava mais com uma gravação danificada; uma cópia com taxa maior que a da linha do tempo não é mais usada.
+- *Prepare for Disc Now no longer hangs on a damaged recording; a copy made at a higher bitrate than the timeline's is no longer used.*
+- Legendas: arquivos com espaços nas linhas em branco são lidos certo, os tempos das legendas em imagem não atrasam mais, e uma fala que começa depois do fim não se perde.
+- *Subtitles: files with spaces on their blank lines are read right, picture subtitle times no longer drift, and a line that starts after its end is no longer lost.*
+- Menus: o que é digitado num botão não vai mais para outro. Itens colados em outro projeto não levam ligações para o que não existe lá.
+- *Menus: what is typed for one button no longer goes to another. Items pasted into another project don't bring links to things that aren't there.*
+- A apresentação de fotos volta a andar no monitor, o som não começa mais depois de sair da Prévia, e fechar o programa sempre pergunta sobre alterações não salvas.
+- *A slideshow plays on the monitor again, sound no longer starts after leaving the Preview, and quitting always asks about unsaved changes.*
+- O código da imagem não aparece mais para um projeto que já mudou.
+- *The image's check code is no longer shown for a project that has changed.*
+
 ## 2026.12.25-2 — 2026-12-25
 
 - DVD: uma legenda longa não impede mais a criação do disco. Algumas frases compridas numa linha só passavam do que o DVD permite, e a geração falhava; agora elas são ajustadas para caber, sem diferença visível. O Blu-ray não tinha esse problema.
